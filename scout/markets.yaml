@@ -3615,3 +3615,27 @@ markets:
   sources: ['https://www.tickettailor.com/events/gingerbiscuitevents/2421397']
   decision: new
   our_notes: null
+
+- id: mi-cubic-winter-christmas-market
+  name: mi cubic Winter Christmas Market (Dalston)
+  type: popup
+  city: London
+  where: 538 Kingsland Road, London E8 4AH (a fashion, art and Japanese-café space)
+  organiser: mi cubic
+  url: https://www.instagram.com/mi.cubic/
+  apply_url: null
+  dates: Thu-Sat 17-19 Dec 2026 (three-day winter Christmas market)
+  next_date: 2026-12-17
+  apply: {status: closed, deadline: 2026-11-29, opens: null}
+  window: Open call shared on Xiaohongshu; applications closed 29 Nov 2026
+  fee_gbp: null
+  cost: Not published; ask the organiser. Stalls can be shared by up to three brands.
+  commission_pct: null
+  requires: [Email micubic.official@gmail.com or DM Instagram @mi.cubic]
+  watch_out: Seen only in a Xiaohongshu post (shared via WeChat) that a friend of the organiser published, not on an organiser website. Fee and stall size unknown. The call names Vintage and Jewellery among the categories it wants.
+  fit: 4
+  why: Indoor pre-Christmas pop-up in Dalston, a young crowd. It explicitly invites vintage and jewellery sellers, runs three days in the last Christmas week, and shared stalls keep the cost down.
+  checked: 2026-11-29
+  sources: [Owner-supplied screenshots of the Xiaohongshu open call, 29 Nov 2026]
+  decision: applied
+  our_notes: Applied by email to micubic.official@gmail.com on 29 Nov 2026 (deadline day), in Chinese and English, with 5 product photos. Asked for all three days or whichever are available, plus fee, stall size and next steps.
