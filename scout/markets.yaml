@@ -29,7 +29,7 @@ markets:
   organiser: Frock Me!
   url: https://www.frockmevintagefashion.com/fair-dates
   apply_url: https://www.frockmevintagefashion.com/exhibitors
-  dates: Sun 6 Dec 2026 (Chelsea Old Town Hall, 60+ dealers); Sun 7 Feb 2027 (Chelsea Old Town Hall); Sun 14 Mar 2027 (Kensington Town Hall, 100+ dealers); all 11am-5.30pm. Last held Sun 15 Nov 2026 (Victoria, Lindley Hall, ~80). Further 2027 dates not yet published
+  dates: Sun 6 Dec 2026 (Chelsea Old Town Hall, 60+ dealers); Sun 7 Feb 2027 (Chelsea Old Town Hall); Sun 14 Mar 2027 (Kensington Town Hall, 100+ dealers); Sun 11 Apr 2027 and Sun 9 May 2027 (Chelsea Old Town Hall); Sun 6 Jun 2027 (Lindley Hall, Royal Horticultural Halls); all 11am-5.30pm. Last held Sun 15 Nov 2026 (Victoria, Lindley Hall, ~80). No dates after 6 Jun 2027 published yet
   next_date: 2026-12-06
   apply: {status: closed, deadline: null, opens: null}
   window: No cycle. Stands are fully booked with a 'substantial waiting list'; new exhibitors are considered only
@@ -46,7 +46,7 @@ markets:
   why: London's benchmark vintage fashion fair. Dealers are vetted ('the very best in their chosen field'), the
     Victoria edition names vintage jewellery dealers as a core category, and visitors pay £8 to get in. The audience
     is ideal, but it is effectively closed (waitlist), so treat it as a long-term goal.
-  checked: 2026-11-23
+  checked: 2026-11-30
   sources: ['https://www.frockmevintagefashion.com/fair-dates', 'https://www.frockmevintagefashion.com/exhibitors',
     'https://www.frockmevintagefashion.com/frockmevictoria', 'https://www.frockmevintagefashion.com/plan-your-visit']
   decision: new
@@ -249,7 +249,7 @@ markets:
   why: 'The audience is right: the Fair cites a dealer saying more than half their sales go to 25-40-year-olds,
     alongside interior designers. But jewellery is a side category and the dealer references and vetting are a real
     barrier for a new business. A target for 2027-28 once established.'
-  checked: 2026-11-23
+  checked: 2026-11-30
   sources: ['https://decorativefair.com/exhibit-or-sell/', 'https://decorativefair.com/winter-fair/', 'https://decorativefair.com/']
   decision: new
   our_notes: null
@@ -357,7 +357,7 @@ markets:
   watch_out: Quarterly only. Broad suburban antiques/homewares crowd; outside the London postcode.
   fit: 3
   why: A Sunday fair aimed at private buyers ('decorative antiques, vintage ... vintage clothing, jewellery'), and the £85 table breaks even on about one sale, so it's a low-risk test. The audience is broader and more bargain-minded than the target customer.
-  checked: 2026-11-23
+  checked: 2026-11-30
   sources: ['https://www.sunburyantiques.com/sandown/', 'https://www.sunburyantiques.com/', 'https://www.thejockeyclub.co.uk/kempton/events-tickets/sunbury-antiques-market-7/sunbury-antiques-market/']
   decision: new
   our_notes: null
@@ -2005,7 +2005,7 @@ markets:
   organiser: Flea London
   url: https://flealondon.com/
   apply_url: https://form.jotform.com/FleaLondon/flea-hackney-bridge-date-request
-  dates: Every weekend, Sat and Sun 11:00-17:00. The booking form now offers 14-15 Nov to 28-29 Nov 2026, then Christmas weekends 5-6, 12-13 and 19-20 Dec 2026. No 2027 dates on the form or homepage yet.
+  dates: Every weekend, Sat and Sun 11:00-17:00. The booking form now offers Sat 28 and Sun 29 Nov 2026, Christmas weekends 5-6, 12-13 and 19-20 Dec 2026 (£55 a day), then 9-10, 16-17, 23-24 and 30-31 Jan 2027 (£45 a day). No February 2027 dates on the form yet.
   next_date: null
   apply: {status: rolling, deadline: null, opens: null}
   window: Request dates on the Jotform trader booking form; bookings are confirmed only once approved and paid (approval email includes a payment link). No deadline stated.
@@ -2016,7 +2016,7 @@ markets:
   watch_out: Requires £5M public liability cover, higher than the £1M most fairs ask for. East London weekend crowd mixing vintage homewares, clothing and jewellery with makers, records and food. Cancellation terms not stated on the form.
   fit: 3
   why: 'Organiser site now loads: vintage goods are a named trader category, jewellery is part of the described mix, and about 1 sale covers the £45 day pitch, with Christmas weekends still bookable. Kept at 3 because the casual Hackney Wick weekend crowd likely pays less than £100-300.'
-  checked: 2026-11-23
+  checked: 2026-11-30
   sources: ['https://flealondon.com/', 'https://form.jotform.com/FleaLondon/flea-hackney-bridge-date-request', 'https://ma.to/event/flea-london-market-18-jul-2026', 'https://bermondseystreet.london/last-flea-vintage-market-weekend-4-5-april/']
   decision: shortlist
   our_notes: null
@@ -2307,7 +2307,7 @@ markets:
     no travel and two Christmas dates still open. Curated, Instagram-literate crowd, but a craft-and-flea audience
     with lower price expectations, and resale sits at the edge of who they recruit. The fee is null because London
     prices sit behind the Eventaly login.
-  checked: 2026-11-23
+  checked: 2026-11-30
   sources: ['https://eventaly.com/event/london-canada-waters-craft-flea/', 'https://eventaly.com/organiser/craft-flea/']
   decision: new
   our_notes: null
@@ -2333,7 +2333,7 @@ markets:
     inappropriate stock be kept out of view. Same venue as Judy''s Brighton.'
   fit: 3
   why: Tracked so the next Brighton date gets caught; it now has a Christmas date (Sat 5 Dec 2026). The same curated craft-and-flea format scored 3 in Manchester and Glasgow, in a striking venue an hour from London. Fee is null because Brighton prices sit behind the Eventaly login.
-  checked: 2026-11-23
+  checked: 2026-11-30
   sources: ['https://eventaly.com/event/brightons-craft-flea-3/', 'https://eventaly.com/organiser/craft-flea/']
   decision: new
   our_notes: null
@@ -2490,7 +2490,7 @@ markets:
     on Go East's wanted list, Sunday-only days keep it to one day, and a dated run through March 2027 allows a repeat
     test. At £65 a day, break-even is under 1 piece. Kept at 3 because the flea and bric-a-brac mix likely pays
     less than £85-£300.
-  checked: 2026-11-23
+  checked: 2026-11-30
   sources: ['https://linktr.ee/go.east.vintage', 'https://docs.google.com/forms/d/e/1FAIpQLScas-0VpnPtanXIZuG_cPrk5D7O4UwJICnRIQNuJvay85o4ag/viewform',
     'https://ma.to/venue/go.east.vintage', 'https://www.eventbrite.co.uk/o/go-east-vintage-39447572513']
   decision: shortlist
@@ -2525,7 +2525,7 @@ markets:
   why: Hackney Wick is squarely the young East London crowd the owner wants, and a £45-£55 one-day tabletop is the
     lightest-weight test found this run (break-even under 1 piece). Vintage is one of the two trader streams. Kept
     at 3 because it is new, maker-mixed and unproven.
-  checked: 2026-11-16
+  checked: 2026-11-30
   sources: ['https://linktr.ee/go.east.vintage', 'https://docs.google.com/forms/d/e/1FAIpQLSeOHexhaV6mSTbV1aB8OFc-V8ETxmxrXJKNIQuPgw_Sl_vshQ/viewform',
     'https://ma.to/venue/go.east.vintage']
   decision: shortlist
@@ -2605,13 +2605,10 @@ markets:
   organiser: Truman Markets (Instagram @weekends.market)
   url: https://www.trumanbrewery.com/web/upcoming-events.pl
   apply_url: https://docs.google.com/forms/d/e/1FAIpQLSd4yJysuyYQ6X-yAIaimKn9uvCTxblOoXrL3gaCbibold3__g/viewform
-  dates: Themed weekend edits, Sat-Sun 11am-6pm. Jewellery Edit 7-8 Nov 2026 (just passed); Craft Edit 28-29 Nov
-    2026 (F Block G4, billed as a makers' market). An Ethical Edit has also run (date not verified). No 2027 dates
-    published.
-  next_date: 2026-11-28
-  apply: {status: open, deadline: null, opens: null}
-  window: One sign-up form covers all the edits, and its options change each season (on 9 Nov it still offered the
-    Jewellery Edit 7-8 Nov and the Craft Edit 28-29 Nov). Contact markets@trumanbrewery.com or 020 7770 6028.
+  dates: 'Themed weekend edits, Sat-Sun 11am-6pm. Jewellery Edit 7-8 Nov 2026 and Craft Edit 28-29 Nov 2026 (billed as a makers'' market) have both passed. An Ethical Edit has also run (date not verified). No 2027 edits published: Truman''s upcoming-events page lists no Weekends edit between Dec 2026 and Mar 2027.'
+  next_date: null
+  apply: {status: closed, deadline: null, opens: null}
+  window: One sign-up form covers all the edits, and its options change each season. On 30 Nov 2026 it still offered only the past Jewellery Edit (7-8 Nov) and Craft Edit (28-29 Nov). Watch it for 2027 edits. Contact markets@trumanbrewery.com or 020 7770 6028.
   fee_gbp: null
   cost: Not published.
   commission_pct: null
@@ -2625,7 +2622,7 @@ markets:
   why: A jewellery-themed weekend edit on Brick Lane is exactly the venue and crowd the owner wants, and it books
     a weekend, not a 7-day unit. But the series looks maker-led, and whether it accepts vintage resale is unconfirmed.
     Worth one question to Truman Markets when the next Jewellery Edit is announced; raise the fit if they say yes.
-  checked: 2026-11-09
+  checked: 2026-11-30
   sources: ['https://www.trumanbrewery.com/web/upcoming-events.pl', 'https://docs.google.com/forms/d/e/1FAIpQLSd4yJysuyYQ6X-yAIaimKn9uvCTxblOoXrL3gaCbibold3__g/viewform',
     'https://linktr.ee/bricklanetrumanmarkets', 'https://www.eventbrite.co.uk/e/weekends-jewellery-edit-tickets-1982889944201',
     'https://www.eventbrite.co.uk/o/31510426709']
@@ -2678,12 +2675,10 @@ markets:
   organiser: So Last Century (since 2015; also runs Catford, Dulwich, Beckenham and Deptford events)
   url: https://www.solastcenturyfair.co.uk/traders
   apply_url: null
-  dates: Sun 29 Nov 2026, 10:30am-4pm ("sold out - waiting list only"); Sun 7 Mar 2027 (Mother's Day UK), "Not yet
-    open for bookings".
-  next_date: 2026-11-29
+  dates: 'Next: Sun 7 Mar 2027 (Mother''s Day UK), "Not yet open for bookings" on 30 Nov 2026. Last held Sun 29 Nov 2026, 10:30am-4pm (it was "sold out - waiting list only"). No later Goldsmiths date is listed; the Traders page runs to Oct 2027 (Beckenham, Dulwich and Catford dates).'
+  next_date: 2027-03-07
   apply: {status: opens-later, deadline: null, opens: null}
-  window: Email applications. Each date shows its availability on the Traders page, and the 7 Mar 2027 edition is
-    "Not yet open for bookings". Ask now to go on the waiting list for 29 Nov and to be first in line for 7 Mar.
+  window: Email applications. Each date shows its availability on the Traders page; on 30 Nov 2026 the 7 Mar 2027 edition was still "Not yet open for bookings", like every 2027 date. Re-check weekly for it to open.
   fee_gbp: null
   cost: Stand fee not published. Visitor entry at Catford was £4 on the door, £3 in advance.
   commission_pct: null
@@ -2698,7 +2693,7 @@ markets:
   why: A one-day indoor fair with 50+ hand-picked vintage traders in a university Great Hall, giving a young South
     London and student crowd. The 7 Mar 2027 edition falls on Mother's Day itself, the jewellery-gifting peak. The
     weaknesses are the probably lower price frame and the 25-year age rule. The stand fee is not published (null).
-  checked: 2026-11-16
+  checked: 2026-11-30
   sources: ['https://www.solastcenturyfair.co.uk/traders', 'https://www.solastcenturyfair.co.uk/next-events', 'https://www.ianvisits.co.uk/calendar/?p=435526',
     'https://www.gold.ac.uk/calendar/?id=16267']
   decision: applied
@@ -2729,7 +2724,7 @@ markets:
   why: A design-literate, affluent Dulwich audience and a gallery setting that suits a curated designer jewellery
     table. The crowd is older than the owner's target and Christmas is waitlist-only, so this is a plausible test,
     mainly via the waiting list.
-  checked: 2026-11-16
+  checked: 2026-11-30
   sources: ['https://www.solastcenturyfair.co.uk/traders', 'https://www.solastcenturyfair.co.uk/next-events']
   decision: applied
   our_notes: 'Same email, 10 Nov 2026: asked for the 5-6 Dec waiting list.'
@@ -2793,7 +2788,7 @@ markets:
   why: Weekend shop-small markets in places with a young, style-conscious crowd (Selfridges, Battersea Power Station,
     The Shard). They have taken vintage before, but the current application wording leans to makers. The fee is
     unknown. Watch for the 2027 call.
-  checked: 2026-11-23
+  checked: 2026-11-30
   sources: ['https://www.saladdaysmarket.co.uk/', 'https://www.saladdaysmarket.co.uk/apply-for-the-market', 'https://rose-copper-gzty.squarespace.com/salad-days-market-blog/applications-process-apply-to-salad-days-market']
   decision: new
   our_notes: null
@@ -3010,9 +3005,8 @@ markets:
   organiser: Hackney Flea Market Ltd
   url: https://www.eventbrite.co.uk/e/hackney-flea-market-tickets-1718407907309
   apply_url: https://hackneyfleamarket.com/
-  dates: 'Monthly. Next: Sat 28 Nov 2026 (the listing runs 10am Sat to 5pm Sun 29 Nov), then 9 Jan and 13 Feb 2027.
-    Free entry.'
-  next_date: 2026-11-28
+  dates: Monthly, on Saturdays. The organiser's Eventbrite page lists Sat 9 Jan, Sat 13 Feb (Valentine's weekend) and Sat 3 Apr 2027; no March 2027 date. Last held Sat 28 Nov 2026.
+  next_date: 2027-01-09
   apply: {status: unknown, deadline: null, opens: null}
   window: Monthly; trader route via hackneyfleamarket.com (blocked to automated fetches)
   fee_gbp: null
@@ -3027,7 +3021,7 @@ markets:
   why: Indoor and in a young Stoke Newington crowd, with 40 'handpicked vintage traders', so resellers are the norm.
     But it is a salvage-flea price frame, and the fee and application route can't be verified. A sibling of Thriftmas
     (fit 3); ask about both at once.
-  checked: 2026-11-10
+  checked: 2026-11-30
   sources: ['https://www.eventbrite.co.uk/e/hackney-flea-market-tickets-1718407907309', 'https://www.eventbrite.co.uk/o/hackney-flea-maket-4527233341']
   decision: new
   our_notes: null
@@ -3191,8 +3185,8 @@ markets:
   organiser: Museum of the Home
   url: https://museumofthehome.org.uk/whats-on/winter-market/
   apply_url: null
-  dates: Sat 28 Nov 2026, 11am-4pm (early access from 10am, £8); pay-what-you-can entry
-  next_date: 2026-11-28
+  dates: Last held Sat 28 Nov 2026, 11am-4pm (early access from 10am, £8); pay-what-you-can entry. The event page now marks it "PAST EVENT" and announces no 2027 edition.
+  next_date: null
   apply: {status: closed, deadline: null, opens: null}
   window: Annual; applications run in summer. The 2025 call closed 20 Jul 2025 (museum's own 2025 application page);
     a ma.to listing (not the organiser) says 2026 vendor applications closed 10 Aug 2026. Look for the call around
@@ -3208,7 +3202,7 @@ markets:
   why: One curated day in Hoxton with a young, design-literate crowd. The museum's own page says the 50+ stalls
     include "independent makers, small businesses and vintage sellers", so resellers are allowed. Too late for 2026;
     worth tracking for 2027.
-  checked: 2026-11-23
+  checked: 2026-11-30
   sources: ['https://museumofthehome.org.uk/whats-on/winter-market/', 'https://museumofthehome.org.uk/about-us/work-with-us/winter-market-2025-applications',
     'https://ma.to/event/winter-market-at-museum-of-the-home-28-nov-2026']
   decision: new
@@ -3495,9 +3489,7 @@ markets:
   organiser: Better Things London
   url: https://www.betterthingslondon.com/pages/pop-up-shop-availability
   apply_url: https://www.betterthingslondon.com/pages/pop-up-shop-availability
-  dates: 'Whole-shop takeover by the week. 2027 weeks shown as available: w/c 25 Jan, 22 Mar, 29 Mar, 7 Jun, 14
-    Jun, 23 Aug, 30 Aug, 8 Nov (w/c 18 Jan booked). No week around Valentine''s (14 Feb) or Mother''s Day (7 Mar)
-    is offered. Shop hours Mon-Sat 10am-5pm or 5:30pm (the site gives both), Sun 11am-4pm.'
+  dates: 'Whole-shop takeover by the week. 2027 weeks listed without a "Booked" label (so presumably free; the page does not say "available"): w/c 25 Jan, 22 Mar, 29 Mar, 7 Jun, 14 Jun, 23 Aug, 30 Aug, 8 Nov. Booked: w/c 18 Jan, 5 Apr, 31 May, 25 Oct, 1 Nov. No February week is listed, and none around Mother''s Day (7 Mar). Shop hours Mon-Sat 10am-5pm or 5:30pm (the site gives both), Sun 11am-4pm.'
   next_date: null
   apply: {status: rolling, deadline: null, opens: null}
   window: 'Pop-up weeks: book by email, first come first served from the availability page. Separately, the shop
@@ -3520,7 +3512,7 @@ markets:
     open to book now and an email route. Held at 3 by the location (Forest Hill, not Brick Lane, Hackney or King's
     Cross), the commitment of staffing a whole shop for a week, the unpublished price, and no week on the Valentine's
     or Mother's Day peaks.
-  checked: 2026-11-23
+  checked: 2026-11-30
   sources: ['https://www.betterthingslondon.com/pages/pop-up-shop-availability', 'https://www.betterthingslondon.com/pages/apply-now',
     'https://www.betterthingslondon.com/pages/contact', 'https://www.betterthingslondon.com/', 'https://www.sorrelljewels.com/market-dates']
   decision: new
@@ -3639,3 +3631,111 @@ markets:
   sources: [Owner-supplied screenshots of the Xiaohongshu open call, 29 Nov 2026]
   decision: applied
   our_notes: 'Applied 29 Nov by email. Izu replied 29 Nov with terms and the PDF pack. A confirmation reply (all three days, 1 table, asking for the agreement and payment details) is drafted in Gmail, not sent. Your call: it commits £251 by 1 Dec.'
+
+- id: playing-outside-valentines-market
+  name: Playing Outside Market — Valentine's Market (Corner Corner, Canada Water)
+  type: market
+  city: London
+  where: Corner Corner, Canada Water, London SE16 7LL (the same venue as Lou Lou's London, Craft & Flea London and
+    Salad Days). Its Christmas edition is at BOXPARK Wembley, HA9 0JT.
+  organiser: Playing Outside (run by @shaw.22, a London designer and illustrator; links at linktr.ee/shaw22)
+  url: https://linktr.ee/shaw22
+  apply_url: https://forms.gle/16bkzx3XKozoUTgH8
+  dates: 'Valentine''s Market Sat 13 Feb 2027, 11am-6pm, Corner Corner, Canada Water. Also a Christmas Market Sun
+    6 Dec 2026, 11am-6pm, BOXPARK Wembley (waitlist only). Earlier editions: Playing Outside Pop Up Festival, 12
+    Sep 2026 (per a ma.to listing).'
+  next_date: 2027-02-13
+  apply: {status: closed, deadline: null, opens: null}
+  window: 'Applications open per pair of markets and are announced on Instagram (@shaw.22). The trade form says
+    "applications for our next two Playing Outside markets are now closed" (6 Dec 2026 and 13 Feb 2027), but a waitlist
+    form is open: "if a space becomes available, we''ll be dipping into this list". Choose "valentines market —
+    saturday 13 february, Corner Corner".'
+  fee_gbp: null
+  cost: Not published on the forms.
+  commission_pct: null
+  requires: ['Waitlist Google Form: full name, artist/brand name, bank account holder name, traded with Playing
+      Outside before, website, Instagram, TikTok, phone', '"What do you make?" description, category (options include
+      ''jewellery'' and ''curated vintage - clothing''), "how is your work made?", lowest-highest price range, which
+      market(s)', 'No AI-generated work, packaging, prints or promotion']
+  watch_out: 'Waitlist only, with no guarantee of a space. Maker-led: the form''s no-AI note says "everything about
+    your brand should be handmade and designed by you!", and "how is your work made?" offers only maker answers.
+    The only vintage category is clothing. The example price range ("10-150") points to a lower price frame. Fee
+    unknown. When answering "what do you make?", describe curated vintage designer jewellery and never where it
+    comes from. D3 gate.'
+  fit: 3
+  why: A Valentine's-day market (Sat 13 Feb 2027) with a young, Instagram-led creative crowd (DJs, workshops), and
+    the waitlist form explicitly wants "considered vintage rather than things you'd find on the high street". A
+    plausible gifting-season test. Held at 3 because it is maker-led, vintage is a side category, the price frame
+    is likely low, applications are closed to the waitlist, and the fee is unknown. Verified on the organiser's
+    own linktree and forms.
+  checked: 2026-11-30
+  sources: ['https://linktr.ee/shaw22', 'https://forms.gle/16bkzx3XKozoUTgH8', 'https://docs.google.com/forms/d/e/1FAIpQLSeTbkFOPAY4pHBWEuvuoV3sVribvu1D6jgV3TFeg6pb09uSmQ/viewform',
+    'https://ma.to/venue/shaw.22', 'https://ma.to/event/playing-outside-valentines-market-13-feb-2027']
+  decision: new
+  our_notes: null
+
+- id: local-makers-market-london
+  name: Local Makers Market — London markets (Corner Corner, Abney Public Hall, Wanstead)
+  type: market
+  city: London
+  where: Corner Corner, Canada Water SE16; Abney Public Hall, Stoke Newington N16; Christchurch Hall, Wanstead E11.
+    Also runs markets in Norwich and Cambridge.
+  organiser: Local Makers Market (hello@localmakers.uk)
+  url: https://localmakers.uk/markets
+  apply_url: https://localmakers.uk/apply
+  dates: 'London 2027, 11am-4pm: Sat 6 and Sun 7 Feb (Abney Public Hall, "Samples, seconds and Sale market"); Saturdays
+    3 Apr, 1 May, 5 Jun, 3 Jul, 7 Aug and 4 Sep (Corner Corner); Sat 20 and Sun 21 Nov (Abney Public Hall); Sat
+    27 Nov (Wanstead).'
+  next_date: 2027-02-06
+  apply: {status: open, deadline: 2026-12-01, opens: null}
+  window: 'One application round for the whole 2027 programme: "Deadline: Tuesday 1 December 2026", "Decisions:
+    By Monday 11 January 2027". Late applicants can still fill in the form to join a waiting list.'
+  fee_gbp: 74.95
+  cost: Corner Corner and Abney Public Hall £74.95 per pitch, table included; Wanstead £64.95 bring your own table
+    or £69.95 with a table.
+  commission_pct: null
+  requires: ['Application form: name, business name, email, area you live in, Instagram, website, bio, price point,
+      photo permission', '"What do you make?" (a makers'' category list)', Public liability insurance (Yes / No
+      / will have it by the market)]
+  watch_out: Makers only. The form asks "What do you make?", the site promises "handmade design, meet the makers",
+    and there is no route for resold vintage. Its example price point is "£5–£60, mostly £15–£30". Dates and prices
+    were read from the site's own script bundle, because its pages render client-side.
+  fit: 1
+  why: 'Ruled out: a makers'' market with no place for resale, and a low price frame. Recorded because it runs a
+    Valentine''s-season weekend (6-7 Feb 2027) and monthly Corner Corner Saturdays, so it will keep surfacing in
+    searches.'
+  checked: 2026-11-30
+  sources: ['https://localmakers.uk/apply', 'https://localmakers.uk/markets', 'https://localmakers.uk/']
+  decision: new
+  our_notes: null
+
+- id: lower-marsh-market-waterloo
+  name: Lower Marsh Market (Waterloo weekday street market)
+  type: market
+  city: London
+  where: Lower Marsh, Waterloo, London SE1 (outdoor street market)
+  organiser: Lower Marsh Market
+  url: https://www.lowermarshmarket.com/apply
+  apply_url: https://www.lowermarshmarket.com/apply
+  dates: Mon-Fri 11am-3pm. Craft and produce traders trade Mon, Tue, Wed and Fri (no Thursdays), with a minimum
+    of 10 trading days a month. Closed for the festive period from 25 Dec, reopening 4 Jan.
+  next_date: null
+  apply: {status: rolling, deadline: null, opens: null}
+  window: Rolling online applications for "craft and non food produce traders" (hot food closed); responses within
+    10 working days.
+  fee_gbp: 16
+  cost: Craft stall £16 a day; produce £27; hot food £65. "Prices vary depending on electricity and storage usage".
+    No electrical pitches.
+  commission_pct: null
+  requires: ['Detailed business description, a clear photo of the items, live social media or website links', Own
+      gazebo, No compliance documents uploaded to the form]
+  watch_out: It recruits "craft and non food produce traders" and invites "handmade goods, artisanal products, or
+    unique crafts"; vintage, resale and jewellery are not mentioned. Minimum 10 trading days a month, outdoors under
+    your own gazebo, weekday lunchtimes only. Applicants must not be "too similar to existing traders".
+  fit: 1
+  why: 'Ruled out: a weekday Waterloo street market recruiting handmade craft, with a 10-day monthly minimum, which
+    is the opposite of a low-commitment pop-up. Recorded because it surfaced in Mother''s Day 2027 searches.'
+  checked: 2026-11-30
+  sources: ['https://www.lowermarshmarket.com/apply']
+  decision: new
+  our_notes: null

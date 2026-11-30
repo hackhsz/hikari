@@ -90,6 +90,8 @@ Contents: [London](#london) · [Manchester, Bristol, Glasgow, Brighton](#manches
 - Classic Car Boot Sale trade deck (Adobe-hosted PDF): unreadable
 
 ### Leads not yet researched
+- Judy's now takes new traders through Local Stalls (an org-application link on judysvintagefair.com/traders) (run 8)
+- Playing Outside (Corner Corner, Canada Water): makers-led, but takes "considered vintage". Waitlist form https://forms.gle/16bkzx3XKozoUTgH8 (run 8)
 - Christmas 2026, checked at runs 5–6 with no trader route: Mercato Metropolitano, Westfield, Boxpark, Carnaby/Kingly Court, Brockley, Islington (the council takes proposals from organisers only), Duke of York Square (food only), Herne Hill (food and crafts). Check these again from June 2027.
 - Unchecked city leads: BAaD Festive Market at the Barras, Glasgow (2 Dec); Bristol Folk House Craft & Flea; Zion Craft & Vintage, Bishopsworth
 - Satanic Flea AntiChristmas Fayre, UNLOCKED Shoreditch, 13 Dec (vintage stalls)
