@@ -17,11 +17,17 @@
   {%- capture cards -%}
     {%- assign shown = 0 -%}
     {%- if hc.id -%}
-      {%- for q in hc.products -%}
-        {%- if q.id == p.id or q.available == false -%}{%- continue -%}{%- endif -%}
-        {%- if shown >= 4 -%}{%- break -%}{%- endif -%}
-        {%- assign shown = shown | plus: 1 -%}
-        {%- render 'product-card', card_product: q, tone: 'grey' -%}
+      {%- comment -%} Pieces in the shop first, then Pre-order to fill the row (2026-11-30). {%- endcomment -%}
+      {%- for pass in (1..2) -%}
+        {%- for q in hc.products -%}
+          {%- if shown >= 4 -%}{%- break -%}{%- endif -%}
+          {%- if q.id == p.id or q.available == false -%}{%- continue -%}{%- endif -%}
+          {%- capture qs -%}{%- render 'status', p: q -%}{%- endcapture -%}
+          {%- if pass == 1 and qs == 'presale' -%}{%- continue -%}{%- endif -%}
+          {%- if pass == 2 and qs != 'presale' -%}{%- continue -%}{%- endif -%}
+          {%- assign shown = shown | plus: 1 -%}
+          {%- render 'product-card', card_product: q, tone: 'grey' -%}
+        {%- endfor -%}
       {%- endfor -%}
     {%- endif -%}
   {%- endcapture -%}
