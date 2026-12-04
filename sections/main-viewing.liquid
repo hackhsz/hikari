@@ -54,6 +54,7 @@
 
     {%- if day_over -%}
     <p class="vw-over">{{ 'event.over' | t }} <a class="hero-link" href="{{ routes.root_url | append: '/pages/private-viewing' | replace: '//', '/' }}">{{ 'event.over_link' | t }}</a></p>
+    {%- render 'event-day', kind: 'market' -%}
     {%- else -%}
     <div class="cr-cols{% if cal != blank %} vw-has-cal{% endif %}">
       <div class="cr-col">
@@ -109,6 +110,7 @@
       <div class="cr-col">
         {%- if hours != blank -%}<h2 class="cr-h">{{ hours }}</h2>{%- endif -%}
         {%- if note != blank -%}<div class="cr-steps vw-note">{{ note }}</div>{%- endif -%}
+        {%- if day -%}{%- render 'event-day', kind: 'market' -%}{%- endif -%}
         {%- comment -%} Short notice goes through a message, so the shop can say yes the same day. {%- endcomment -%}
         {%- assign wc = settings.wechat_id | strip -%}
         {%- assign ig = settings.social_instagram | strip -%}

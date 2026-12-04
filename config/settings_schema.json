@@ -87,21 +87,21 @@
         "type": "text",
         "id": "event_date",
         "label": "Day",
-        "default": "2026-11-28",
+        "default": "2026-12-05",
         "info": "YYYY-MM-DD. On this day the home page says Today."
       },
       {
         "type": "text",
         "id": "event_starts",
         "label": "Starts, London time",
-        "default": "2026-11-28 12:00",
+        "default": "2026-12-05 12:00",
         "info": "YYYY-MM-DD HH:MM"
       },
       {
         "type": "text",
         "id": "event_ends",
         "label": "Ends, London time",
-        "default": "2026-11-28 19:00",
+        "default": "2026-12-05 19:00",
         "info": "YYYY-MM-DD HH:MM. Nothing about it shows after this."
       },
       {
@@ -110,6 +110,33 @@
         "label": "Cal.com booking link",
         "default": "karineko/viewing-day-en",
         "info": "The pop-up's own Cal.com event, open on that day only."
+      },
+      {
+        "type": "header",
+        "content": "Outside event"
+      },
+      {
+        "type": "paragraph",
+        "content": "A market or fair the shop is at (owner, 2026-12-04). Shown next to the pop-up in the green line and the banner, with a link to its own page, until it ends. Its name, day and hours are in the language files under event.market_."
+      },
+      {
+        "type": "checkbox",
+        "id": "market_on",
+        "label": "Show the outside event",
+        "default": true
+      },
+      {
+        "type": "text",
+        "id": "market_ends",
+        "label": "Ends, London time",
+        "default": "2026-12-06 16:00",
+        "info": "YYYY-MM-DD HH:MM. Nothing about it shows after this."
+      },
+      {
+        "type": "url",
+        "id": "market_url",
+        "label": "Its page",
+        "info": "For example its Luma page; opens in a new tab."
       }
     ]
   },

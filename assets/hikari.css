@@ -1202,6 +1202,15 @@ html.has-pages.is-glide{scroll-snap-type:none}
   font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;text-decoration:none}
 .ev-note .ev-book:hover{background:var(--paper-mid)}
 .hero--split .ev-note{margin-left:0}
+.ev-note .ev-day{margin-top:14px}
+.ev-note .ev-day+.ev-day{margin-top:18px;padding-top:18px;border-top:1px solid color-mix(in srgb,var(--paper) 28%,transparent)}
+.ev-note .ev-day .ev-when{margin-top:0}
+.ev-note .ev-day .ev-book{margin-top:12px}
+.ev-note .ev-book--line{background:transparent;color:var(--paper);box-shadow:inset 0 0 0 1px var(--paper)}
+.ev-note .ev-book--line:hover{background:color-mix(in srgb,var(--paper) 12%,transparent)}
+.ev-strip .ev-part{display:inline-block}
+.ev-strip .ev-book--wrap{white-space:normal}
+.ev-market{margin:18px 0 0;font-size:14.5px;line-height:1.6;max-width:42ch}
 .announce:has(.ev-strip),body:has(.hero--film) .mast-announce--event{background:var(--midori);color:var(--paper)}
 .ev-strip .ev-book{color:inherit;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
 body:has(.hero--film) .mast.off-film .mast-announce--event{pointer-events:auto}

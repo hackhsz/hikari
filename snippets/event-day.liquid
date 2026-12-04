@@ -1,25 +1,37 @@
 {%- comment -%}
   The pop-up (owner, 2026-11-23: "we are doing an event this Saturday ... figure out somewhere we can
-  showcase this and do the promotion": at our place, Saturday 28 November, 1pm to 8pm, booked through its own
-  Cal.com event, no offer; 2026-11-25: "we dont want to say viewing day, just say pop-up" and "create a banner
-  to make this pop up look more obvious"; 2026-11-25 evening: the owner's own words, shorter, said as 12pm to 7pm (owner: "Say 12 pm to 7:00pm"; Cal.com still books 11:30am to 7pm), with the
-  day's offers on its page). Theme settings → Pop-up turn it on and say when it ends; the words
-  are in the language files under event. After it ends nothing here shows (the storefront page isn't cached,
-  so this is worked out on every visit).
+  showcase this and do the promotion": at our place, booked through its own Cal.com event; 2026-11-25:
+  "we dont want to say viewing day, just say pop-up" and "create a banner to make this pop up look more
+  obvious"; the owner's own words, shorter, said as 12pm to 7pm, with the day's offers on its page).
+  Since 2026-12-04 also an outside event the shop is at (owner: "make a banner/announcement that we will be
+  at this event this sunday ... also highlight that we are taking appointments this weekend (pop-up -
+  Saturday)"): theme settings → Pop-up → Outside event, a link to its own page (Luma), shown until it ends.
+
+  Theme settings turn each on and say when it ends; the words are in the language files under event
+  (the pop-up: event.when, heading, ...; the outside event: event.market_*). After an end, its part goes
+  by itself (the storefront page isn't cached, so this is worked out on every visit).
 
   Params: kind
-    'on'    prints 1 while the pop-up is on (capture it to decide)
-    'strip' the line above the masthead, on the green: Pop-up · Saturday 28 November, 12pm to 7pm · Book a time
-    'hero'  the banner under the home film's words: a green card with the day, the hours, where, and a button
-  Its page has the handle pop-up (viewing-day until it was renamed; both still work).
+    'on'      prints 1 while the pop-up is on (capture it to decide)
+    'strip'   the line above the masthead, on the green: each one that is on, its day and a link
+    'hero'    the banner under the home film's words: "This weekend", then each one that is on, with a button
+    'market'  one sentence about the outside event with its link, for the pop-up page
+  The pop-up's page has the handle pop-up (viewing-day until it was renamed; both still work).
 {%- endcomment -%}
 {%- liquid
+  assign ev_now = 'now' | date: '%s' | plus: 0
   assign ev_on = false
   if settings.event_on and settings.event_ends != blank
-    assign ev_now = 'now' | date: '%s' | plus: 0
     assign ev_end = settings.event_ends | date: '%s' | plus: 0
     if ev_end > ev_now
       assign ev_on = true
+    endif
+  endif
+  assign mk_on = false
+  if settings.market_on and settings.market_ends != blank and settings.market_url != blank
+    assign mk_end = settings.market_ends | date: '%s' | plus: 0
+    if mk_end > ev_now
+      assign mk_on = true
     endif
   endif
   if ev_on
@@ -36,17 +48,36 @@
     assign ev_url = routes.root_url | append: '/pages/' | append: ev_handle | replace: '//', '/'
   endif
 -%}
-{%- if ev_on -%}
-  {%- case kind -%}
-    {%- when 'on' -%}1
-    {%- when 'strip' -%}
-      <span class="ev-strip"><span class="ev-label">{{ 'event.label' | t }}</span> · {{ ev_when }} · <a class="ev-book" href="{{ ev_url }}">{{ 'event.book' | t }}</a></span>
-    {%- when 'hero' -%}
+{%- case kind -%}
+  {%- when 'on' -%}{%- if ev_on -%}1{%- endif -%}
+  {%- when 'market' -%}
+    {%- if mk_on -%}<p class="ev-market">{{ 'event.market_line' | t }} <a class="hero-link" href="{{ settings.market_url | escape }}" target="_blank" rel="noopener">{{ 'event.market_link' | t }}</a></p>{%- endif -%}
+  {%- when 'strip' -%}
+    {%- if ev_on or mk_on -%}
+      <span class="ev-strip">
+        {%- if ev_on -%}<span class="ev-part"><span class="ev-label">{{ 'event.strip_pop' | t }}</span> · <a class="ev-book" href="{{ ev_url }}">{{ 'event.book' | t }}</a></span>{%- endif -%}
+        {%- if ev_on and mk_on -%}<span class="ev-sep" aria-hidden="true"> · </span>{%- endif -%}
+        {%- if mk_on -%}<span class="ev-part"><a class="ev-book ev-book--wrap" href="{{ settings.market_url | escape }}" target="_blank" rel="noopener">{{ 'event.market_strip' | t }}</a></span>{%- endif -%}
+      </span>
+    {%- endif -%}
+  {%- when 'hero' -%}
+    {%- if ev_on or mk_on -%}
       <div class="ev-note">
-        <p class="ev-label">{{ 'event.label' | t }}</p>
-        <p class="ev-when">{{ ev_when }}</p>
-        <p class="ev-where">{{ 'event.where' | t }}</p>
-        <a class="ev-book" href="{{ ev_url }}">{{ 'event.book' | t }}</a>
+        <p class="ev-label">{{ 'event.weekend' | t }}</p>
+        {%- if ev_on -%}
+        <div class="ev-day">
+          <p class="ev-when">{{ 'event.heading' | t }}</p>
+          <p class="ev-where">{{ 'event.pop_detail' | t }}</p>
+          <a class="ev-book" href="{{ ev_url }}">{{ 'event.book' | t }}</a>
+        </div>
+        {%- endif -%}
+        {%- if mk_on -%}
+        <div class="ev-day">
+          <p class="ev-when">{{ 'event.market_day' | t }}</p>
+          <p class="ev-where">{{ 'event.market_detail' | t }}</p>
+          <a class="ev-book ev-book--line" href="{{ settings.market_url | escape }}" target="_blank" rel="noopener">{{ 'event.market_link' | t }}</a>
+        </div>
+        {%- endif -%}
       </div>
-  {%- endcase -%}
-{%- endif -%}
+    {%- endif -%}
+{%- endcase -%}
