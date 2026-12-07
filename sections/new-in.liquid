@@ -5,13 +5,20 @@
 {%- assign items = collections.all.products | sort: 'published_at' | reverse -%}
 {%- assign limit = section.settings.count | default: 8 -%}
 {%- capture cards -%}
+  {%- comment -%} Pieces in the shop first, then Pre-order to fill the row (2026-12-07): the newest
+    four were all Pre-order and the home page showed none of the 17 in stock; Pre-order has its own
+    shelf further down. {%- endcomment -%}
   {%- assign shown = 0 -%}
-  {%- for p in items -%}
-    {%- if shown >= limit -%}{%- break -%}{%- endif -%}
-    {%- capture st -%}{%- render 'status', p: p -%}{%- endcapture -%}
-    {%- if st == 'sold' -%}{%- continue -%}{%- endif -%}
-    {%- assign shown = shown | plus: 1 -%}
-    {%- render 'product-card', card_product: p, tone: 'grey', card_sizes: '(max-width: 860px) 50vw, 25vw' -%}
+  {%- for pass in (1..2) -%}
+    {%- for p in items -%}
+      {%- if shown >= limit -%}{%- break -%}{%- endif -%}
+      {%- capture st -%}{%- render 'status', p: p -%}{%- endcapture -%}
+      {%- if st == 'sold' -%}{%- continue -%}{%- endif -%}
+      {%- if pass == 1 and st == 'presale' -%}{%- continue -%}{%- endif -%}
+      {%- if pass == 2 and st != 'presale' -%}{%- continue -%}{%- endif -%}
+      {%- assign shown = shown | plus: 1 -%}
+      {%- render 'product-card', card_product: p, tone: 'grey', card_sizes: '(max-width: 860px) 50vw, 25vw' -%}
+    {%- endfor -%}
   {%- endfor -%}
 {%- endcapture -%}
 {%- if shown > 0 -%}
