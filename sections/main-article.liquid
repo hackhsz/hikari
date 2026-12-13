@@ -58,6 +58,7 @@
 {%- capture cards -%}
   {%- comment -%} In the shop first (2026-12-13): the linked pieces in stock, then pieces in stock
     from the linked collections until four are in stock, then the linked Pre-order pieces, then
+    Pre-order from the linked collections while fewer than four show, then
     the linked sold ones. Before, the clip-on and Dior makers guides showed only Pre-order cards
     and sold ones, none of the 17 Dior pieces in stock. {%- endcomment -%}
   {%- assign shown = 0 -%}
@@ -100,6 +101,22 @@
     {%- assign shown = shown | plus: 1 -%}
     {%- assign used = used | append: q.handle | append: ',' -%}
     {%- render 'product-card', card_product: q, tone: 'grey' -%}
+  {%- endfor -%}
+  {%- comment -%} Still fewer than four: Pre-order from the linked collections (the Chanel guide,
+    while no Chanel is in stock). {%- endcomment -%}
+  {%- for c in colls -%}
+    {%- if shown >= 4 -%}{%- break -%}{%- endif -%}
+    {%- assign col = collections[c] -%}
+    {%- if col.id == blank -%}{%- continue -%}{%- endif -%}
+    {%- for q in col.products -%}
+      {%- if shown >= 4 -%}{%- break -%}{%- endif -%}
+      {%- if q.available == false -%}{%- continue -%}{%- endif -%}
+      {%- assign qk = ',' | append: q.handle | append: ',' -%}
+      {%- if used contains qk -%}{%- continue -%}{%- endif -%}
+      {%- assign shown = shown | plus: 1 -%}
+      {%- assign used = used | append: q.handle | append: ',' -%}
+      {%- render 'product-card', card_product: q, tone: 'grey' -%}
+    {%- endfor -%}
   {%- endfor -%}
   {%- for h in handles -%}
     {%- assign q = all_products[h] -%}
