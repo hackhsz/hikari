@@ -2423,7 +2423,7 @@ markets:
   url: https://linktr.ee/go.east.vintage
   apply_url: https://forms.gle/Vr4wiyxfeXEbtubJ9
   dates: 'Sat 12 Dec 2026, daytime market 11am-4pm: the only date on the booking form and the linktree on 7 Dec 2026. Last held Sat 14 Nov 2026 (evening market 5pm-9pm). Go East says it runs this ''as a regular event''; no 2027 date published yet.'
-  next_date: 2026-12-12
+  next_date: null
   apply: {status: open, deadline: null, opens: null}
   window: Book on the Strongroom trader booking form. Every application is reviewed for 'a strong, well-balanced
     curation', and a booking is confirmed only once you are sent a payment request and pay it. 'Spaces are limited
@@ -2445,8 +2445,8 @@ markets:
   checked: 2026-12-07
   sources: ['https://linktr.ee/go.east.vintage', 'https://forms.gle/Vr4wiyxfeXEbtubJ9', 'https://ma.to/venue/go.east.vintage',
     'https://www.eventbrite.co.uk/e/go-east-vintage-christmas-night-market-at-strongroom-tickets-2004126760089']
-  decision: applied
-  our_notes: 'Form submitted 15 Nov 2026: Sat 12 Dec, single pitch £50, 1 table, 25% deposit option. Confirmation page shown; Go East will send a payment request if accepted.'
+  decision: accepted
+  our_notes: 'Approved 8 Dec 2026; paid 11 Dec; traded Sat 12 Dec. Go East sent a "Thank you for trading" on 12 Dec. It''s an outdoor courtyard under cover: bring your own rail. Our first market.'
 
 - id: go-east-vintage-doodle-bar-bermondsey
   name: Go East Vintage at Doodle Bar Arches (Bermondsey)
@@ -3117,7 +3117,7 @@ markets:
   url: https://linktr.ee/go.east.vintage
   apply_url: https://docs.google.com/forms/d/e/1FAIpQLSfAau1CmnYXZ14a8CKpiHZmcziWbEK9OkEb1aSIODEfQSbh_g/viewform
   dates: Fridays 11 Dec and 18 Dec 2026 remain (27 Nov and 4 Dec have passed; on 7 Dec the form lists only 11 and 18 Dec); trading 5:30-9pm, set-up from 3pm (ready by 5:15pm). Book either or both.
-  next_date: 2026-12-11
+  next_date: 2026-12-18
   apply: {status: open, deadline: null, opens: null}
   window: One-off festive series. Booking form is live on the Go East linktree; submitting it is a booking request,
     subject to availability and organiser confirmation.
@@ -3142,8 +3142,8 @@ markets:
   checked: 2026-12-07
   sources: ['https://linktr.ee/go.east.vintage', 'https://docs.google.com/forms/d/e/1FAIpQLSfAau1CmnYXZ14a8CKpiHZmcziWbEK9OkEb1aSIODEfQSbh_g/viewform',
     'https://www.eventbrite.co.uk/e/go-east-at-ropewalk-festive-fridays-tickets-2004504274244', 'https://thenudge.com/london-christmas-markets/']
-  decision: applied
-  our_notes: 'Form submitted 15 Nov 2026: Fridays 4, 11 and 18 Dec, tabletop, 1 table; 12.5% of sales. Go East emailed an "Application received" for each date on 15 Nov; awaiting confirmation.'
+  decision: accepted
+  our_notes: 'Fri 11 Dec approved 10 Dec; £10 table hire paid. ACTION: no reply to the end-of-day sales-report email for 11 Dec (booking code in its subject) as of 14 Dec. Go East needs "Gross sales GBP: x" and "Final sales: YES" (or 0.00), then invoices 12.5%. Fri 18 Dec not yet approved by email.'
 
 - id: museum-of-the-home-winter-market
   name: Museum of the Home — Winter Market
