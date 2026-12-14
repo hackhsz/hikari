@@ -2,37 +2,34 @@
 
 ## This week
 
-**Run 9 · 7 Dec 2026.** 127 tracked, up 1.
+**Run 10 · 14 Dec 2026.** 131 tracked, up 4. **The first markets have been traded.**
 
-- **December so far:**
-  - **mi cubic** offered a booth; you declined on 2 Dec (time conflict). Marked `passed`.
-  - **Second Life (5 Dec):** no reply, which under their rules means not selected.
-  - **Go East Wapping (6 Dec):** the courtyard-only offer lapsed. The stale drafts for both are deleted.
-  - **Still possible, but none confirmed yet:**
-    - Go East Strongroom (Sat 12 Dec)
-    - Rope Walk Fridays (11 and 18 Dec)
-    - Thriftmas (19–20 Dec)
-    - Wembley Park festive market (invited; needs £5m public liability cover)
-- **Act now for early 2027:**
-  - **Brick Lane Flea Market, Sat–Sun 20–21 Feb 2027:** Truman invited us to apply, and the Google Form is open. It asks for name, business, phone, links, a brand bio and photos, and gives priority to traders doing both days. The fee isn't published.
-  - **Go East Wapping Power Station, 6–7 Feb and 3–4 Apr 2027:** the booking form is open. Ask for indoor.
-  - **So Last Century Goldsmiths, Sun 7 Mar (Mother's Day):** now "bookings opening soon". We're already on their email list.
-  - **Playing Outside Valentine's Market (Sat 13 Feb):** waitlist only. A half table is £45, and it wants "considered vintage". The curation is 80% POC-owned brands.
-- **Also open:**
-  - Flea London January weekends (£45/day, needs £5m insurance)
-  - Hackney Flea (9 Jan, 13 Feb, 3 Apr)
-  - Better Things shop weeks (w/c 25 Jan, 22 and 29 Mar)
-- **Changed:**
-  - **Netil Market pop-up:** its booking window has passed (closed).
-  - **Second Life:** no 2027 London dates yet.
-  - **Craft & Flea Brighton and Salad Days:** no next dates.
-- **New:** Peckham Salvage Yard (17 Jan, fit 2), a salvage and furniture flea.
-- **Gate:** unchanged ([D3](../docs/DECISIONS.md)). Public liability insurance is still the main blocker.
+- **Traded:**
+  - **Go East Strongroom, Sat 12 Dec:** approved 8 Dec, paid, traded. Outdoor courtyard under cover. Marked `accepted`.
+  - **Go East Rope Walk, Fri 11 Dec:** approved, £10 table paid. Marked `accepted`.
+- **Act now:**
+  - **Rope Walk sales report for 11 Dec is unanswered.** Reply to Go East's "end-of-day sales report" email with `Gross sales GBP: …` and `Final sales: YES` (or 0.00). They then invoice 12.5%.
+  - **Rope Walk Fri 18 Dec:** not approved by email yet.
+- **Waiting / possible:**
+  - Thriftmas (19–20 Dec): no reply, though applications still show as open.
+  - Wembley Park festive market: 19–23 Dec remain, with a 4-day minimum and £5m insurance needed.
+- **Early 2027:**
+  - **Brick Lane Flea, 20–21 Feb:** form still open. It's the one to apply for next.
+  - **So Last Century Goldsmiths, Sun 7 Mar (Mother's Day):** still "opening soon".
+  - **Go East Wapping:** the February date has gone. The next is **10–11 Apr**, and the price has risen to £92/day.
+  - **Lazy Flea:** 3 Jan, applications still closed.
+  - **Craft & Flea London:** Sun 14 Feb (Valentine's), makers-led.
+- **New:**
+  - **Textile Society London fair, 17 Oct 2027** (fit 3; pre-1970s stock).
+  - Midcentury Market Canada Water (fit 2; 1940s–70s homewares).
+  - Spotlight Market (fit 2).
+  - Wembley Park Market (fit 1: no jewellery traders).
+- **Gate:** [D3](../docs/DECISIONS.md) is now behind us in practice: physical trading has started. Worth recording the sell-through from these two markets.
 
 > **Gates.** Physical fairs and pop-ups come after the website converts ([D3](../docs/DECISIONS.md)). Marketplaces are outposts, not the home ([D1](../docs/DECISIONS.md)). Both are tracked now because applications open months ahead. How it works: [README](README.md).
 
 <!-- generated:start -->
-_Tables generated from [`markets.yaml`](markets.yaml) on 07 Dec 2026. 127 tracked._
+_Tables generated from [`markets.yaml`](markets.yaml) on 14 Dec 2026. 131 tracked._
 
 ## Coming up in the next 60 days
 
@@ -40,10 +37,8 @@ Published deadlines, plus events at fit 3+ still taking applications.
 
 | By | Name | City | Apply | Event | Fit | Decision |
 |---|---|---|---|---|---|---|
-| **11 Dec** | [Go East Vintage — Rope Walk Festive Fridays (Maltby Street)](https://linktr.ee/go.east.vintage) | London | open | 11 Dec 2026 | 3 | applied |
-| **12 Dec** | [Go East Vintage — Strongroom Christmas Market (Shoreditch)](https://linktr.ee/go.east.vintage) | London | open | 12 Dec 2026 | 4 | applied |
-| **12 Dec** | [Wembley Park Festive Market (Pop Up Stalls)](https://wembleypark.com/wembley-park-market/) | London | open | 12 Dec 2026 | 4 | applied |
-| **12 Dec** | [Craft & Flea — London, Canada Water](https://eventaly.com/event/london-canada-waters-craft-flea/) | London | open | 12 Dec 2026 | 3 | new |
+| **18 Dec** | [Go East Vintage — Rope Walk Festive Fridays (Maltby Street)](https://linktr.ee/go.east.vintage) | London | open | 18 Dec 2026 | 3 | accepted |
+| **19 Dec** | [Wembley Park Festive Market (Pop Up Stalls)](https://wembleypark.com/wembley-park-market/) | London | open | 19 Dec 2026 | 4 | applied |
 | **19 Dec** | [Thriftmas Market (Hackney Flea Market / DIY Art Market)](https://www.eventbrite.co.uk/e/thriftmas-market-tickets-1992335582359) | London | open | 19 Dec 2026 | 3 | applied |
 | **16 Jan** | [Go East Vintage at Doodle Bar Arches (Bermondsey)](https://linktr.ee/go.east.vintage) | London | open | 16 Jan 2027 | 3 | shortlist |
 | **17 Jan** | [Sandown Antiques, Home & Interiors Fair](https://www.sunburyantiques.com/sandown/) | London | open | 17 Jan 2027 | 3 | new |
@@ -64,9 +59,7 @@ Published deadlines, plus events at fit 3+ still taking applications.
 | applied | [Alfies Antique Market](https://alfiesantiques.com/dealers-at-alfies/) | London | rolling | Permanent; open Tue-Sat 10am-6pm | Enquiry emailed to info@alfiesantiques.com on 2 Nov 2026 (asked about a cabinet, rent, staffing). Awaiting reply. |
 | applied | [Brick Lane Flea Market (Truman Markets, 106 Commercial Street)](https://www.eventbrite.co.uk/e/brick-lane-flea-market-tickets-2000439988857) | London | open | 20 Feb 2027 | November full (11 Nov reply). Apply for February via the form in apply_url. |
 | applied | [Brick Lane Vintage Market (Old Truman Brewery)](https://www.trumanbrewery.com/web/markets.pl) | London | closed | Open 7 days. Mon-Fri 11am-6:30pm, Sat 11am-6pm, Sun 10am-6p… | Enquiry 2 Nov; waiting-list details sent 10 Nov; Truman confirmed on 11 Nov that we're on the waiting list. |
-| applied | [Go East Vintage — Festive Weekender at Wapping Hydraulic Power Station](https://linktr.ee/go.east.vintage) | London | open | 06 Feb 2027 | Form submitted 15 Nov 2026: Sun 6 Dec only, single indoor pitch £70, 1 table, 25% deposit option. Confirmation page shown; payment request follows if accepted. |
-| applied | [Go East Vintage — Rope Walk Festive Fridays (Maltby Street)](https://linktr.ee/go.east.vintage) | London | open | 11 Dec 2026 | Form submitted 15 Nov 2026: Fridays 4, 11 and 18 Dec, tabletop, 1 table; 12.5% of sales. Go East emailed an "Application received" for each date on 15 Nov; awaiting confirmation. |
-| applied | [Go East Vintage — Strongroom Christmas Market (Shoreditch)](https://linktr.ee/go.east.vintage) | London | open | 12 Dec 2026 | Form submitted 15 Nov 2026: Sat 12 Dec, single pitch £50, 1 table, 25% deposit option. Confirmation page shown; Go East will send a payment request if accepted. |
+| applied | [Go East Vintage — Festive Weekender at Wapping Hydraulic Power Station](https://linktr.ee/go.east.vintage) | London | open | 10 Apr 2027 | Form submitted 15 Nov 2026: Sun 6 Dec only, single indoor pitch £70, 1 table, 25% deposit option. Confirmation page shown; payment request follows if accepted. |
 | applied | [Lower Stable Street Market & Shotengai pan-Asian Market (King's Cross)](https://www.kingscross.co.uk/event/lower-stable-street-market) | London | rolling | 19 Nov 2026 | Enquiry emailed to market@kioskn1c.com on 2 Nov 2026 (asked for 19-22 Nov or a later market, fee, and whether resale fits). Awaiting reply. |
 | applied | [Second Life Markets — London curated vintage market (Boiler House, Brick Lane)](https://www.secondlifemarkets.com/) | London | closed | Last held Sat 5 Dec 2026, 10:30am-5pm, at The Boiler House,… | Applied 23 Nov 2026 on the MarketMate form at the owner's request: half stall (1 table) £80, categories Vintage Designer, Jewellery/Watches and Accessories, £100-£300, 5 product photos. "Application Submitted!" shown. Invoice only if approved; no reply means not successful. |
 | applied | [So Last Century Vintage Fair — Goldsmiths, New Cross](https://www.solastcenturyfair.co.uk/traders) | London | opens-later | 07 Mar 2027 | Emailed info@solastcenturyfair.co.uk on 10 Nov 2026: asked to be considered for 7 Mar 2027 (Mother's Day) when bookings open, and for the 29 Nov waiting list. |
@@ -75,9 +68,11 @@ Published deadlines, plus events at fit 3+ still taking applications.
 | applied | [So Last Century — Creekside Christmas Flea Market (Found Works, Deptford)](https://www.solastcenturyfair.co.uk/traders) | London | closed | 19 Dec 2026 | Asked for the 19 Dec waiting list, 15 Nov 2026 (reply in the So Last Century thread). |
 | applied | [SoLo Craft Fair — Pocket Park Christmas Market (Sky Garden)](https://www.solocraftfair.com/pocket-park-market) | London | closed | 23 Nov 2026 | Emailed markets@solocraftfair.com on 15 Nov 2026: waiting list for Pocket Park (23 Nov-6 Dec) or other SoLo Christmas markets, and asked whether pre-owned vintage counts as ethically sourced. |
 | applied | [The Classic Car Boot Sale](https://www.classiccarbootsale.co.uk/) | London | open | 24 Apr 2027 | Enquiry sent 2 Nov 2026 asking about pitches for traders without a classic car. No reply as of 10 Nov. |
-| applied | [The Lazy Flea (Chiswick, Wandsworth and West London venues)](https://www.lazyflea.co.uk/) | London | closed | 12 Dec 2026 | Emailed team@lazyflea.co.uk on 15 Nov 2026 asking to be considered for the Chiswick House Christmas Market (12-13 Dec) or a future Lazy Flea. Applications are officially closed. |
+| applied | [The Lazy Flea (Chiswick, Wandsworth and West London venues)](https://www.lazyflea.co.uk/) | London | closed | 03 Jan 2027 | Emailed team@lazyflea.co.uk on 15 Nov 2026 asking to be considered for the Chiswick House Christmas Market (12-13 Dec) or a future Lazy Flea. Applications are officially closed. |
 | applied | [Thriftmas Market (Hackney Flea Market / DIY Art Market)](https://www.eventbrite.co.uk/e/thriftmas-market-tickets-1992335582359) | London | open | 19 Dec 2026 | Emailed hackneyfleamarket@gmail.com on 10 Nov 2026: asked for a Thriftmas stall (19-20 Dec) and the monthly Hackney Flea, plus the fee and how to apply. |
-| applied | [Wembley Park Festive Market (Pop Up Stalls)](https://wembleypark.com/wembley-park-market/) | London | open | 12 Dec 2026 | Enquiry 15 Nov; Katie replied the same day inviting an application via the Jotform (needs a £5m PLI certificate). |
+| applied | [Wembley Park Festive Market (Pop Up Stalls)](https://wembleypark.com/wembley-park-market/) | London | open | 19 Dec 2026 | Enquiry 15 Nov; Katie replied the same day inviting an application via the Jotform (needs a £5m PLI certificate). |
+| accepted | [Go East Vintage — Rope Walk Festive Fridays (Maltby Street)](https://linktr.ee/go.east.vintage) | London | open | 18 Dec 2026 | Fri 11 Dec approved 10 Dec; £10 table hire paid. ACTION: no reply to the end-of-day sales-report email for 11 Dec (booking code in its subject) as of 14 Dec. Go East needs "Gross sales GBP: x" and "Final sales: YES" (or 0.00), then invoices 12.5%. Fri 18 Dec not yet approved by email. |
+| accepted | [Go East Vintage — Strongroom Christmas Market (Shoreditch)](https://linktr.ee/go.east.vintage) | London | closed | Last held Sat 12 Dec 2026, daytime market 11am-4pm (and Sat… | Approved 8 Dec 2026; paid 11 Dec; traded Sat 12 Dec. Go East sent a "Thank you for trading" on 12 Dec. It's an outdoor courtyard under cover: bring your own rail. Our first market. |
 
 ## Fairs, markets and spaces
 
@@ -87,28 +82,29 @@ Break-even is pitch fee ÷ £84 contribution per piece (D14).
 |---|---|---|---|---|---|---|---|
 | 5 | [Frock Me! Vintage Fashion Fair](https://www.frockmevintagefashion.com/fair-dates) | fair | London | 06 Dec 2026 | closed | Stand fee not published; ask info@frockmevintagefashion.com / 020 7503 9171. Vi… | — |
 | 5 | [Second Life Markets — London curated vintage market (Boiler House, Brick Lane)](https://www.secondlifemarkets.com/) | market | London | Last held Sat 5 Dec 2026, 10:30am-5pm, at The Boiler House,… | closed | Half Stall £80 [1 rail OR 1 table]; Single Stall £130 [2 rails & 1 table OR 3 r… | 1 pc |
-| 4 | [Go East Vintage — Strongroom Christmas Market (Shoreditch)](https://linktr.ee/go.east.vintage) | market | London | 12 Dec 2026 | open | Single pitch (8ft x 8ft) £50; double (16ft x 8ft) £100, per event day; table hi… | 1 pc |
-| 4 | [Wembley Park Festive Market (Pop Up Stalls)](https://wembleypark.com/wembley-park-market/) | market | London | 12 Dec 2026 | open | £100 per day for a full 7ft dressed, covered Christmas show stall with LED ligh… | 3 pc |
-| 4 | [Go East Vintage — Festive Weekender at Wapping Hydraulic Power Station](https://linktr.ee/go.east.vintage) | market | London | 06 Feb 2027 | open | Single pitch (8ft x 8ft) £70 per day; double (16ft x 8ft) £140 per day; table h… | 1 pc |
+| 4 | [Wembley Park Festive Market (Pop Up Stalls)](https://wembleypark.com/wembley-park-market/) | market | London | 19 Dec 2026 | open | £100 per day for a full 7ft dressed, covered Christmas show stall with LED ligh… | 3 pc |
 | 4 | [So Last Century Vintage Fair — Goldsmiths, New Cross](https://www.solastcenturyfair.co.uk/traders) | fair | London | 07 Mar 2027 | opens-later | Stand fee not published. Visitor entry at Catford was £4 on the door, £3 in adv… | — |
+| 4 | [Go East Vintage — Festive Weekender at Wapping Hydraulic Power Station](https://linktr.ee/go.east.vintage) | market | London | 10 Apr 2027 | open | Single pitch (8ft x 8ft) £92 per day; double (16ft x 8ft) £147 per day (up from… | 2 pc |
 | 4 | [The Textile Society — Manchester Antique & Vintage Textile Fair](https://www.textilesociety.org.uk/event/manchester-antique-vintage-textile-fair) | fair | Manchester | 13 Jun 2027 | open | Stands from £110 for the day | 2 pc |
 | 4 | [Camden Passage - Pierrepont Arcade & Charlton Place Markets](https://www.camdenpassageislington.co.uk/markets/pierrepont-arcade-market.html) | market | London | Antiques Wed & Sat (also general antiques/collectables Fri… | rolling | Not published. Covered, lit stall with a ~6ft x 3ft trestle table provided; bri… | — |
+| 4 | [Go East Vintage — Strongroom Christmas Market (Shoreditch)](https://linktr.ee/go.east.vintage) | market | London | Last held Sat 12 Dec 2026, daytime market 11am-4pm (and Sat… | closed | Single pitch (8ft x 8ft) £50; double (16ft x 8ft) £100, per event day; table hi… | 1 pc |
 | 4 | [Lou Lou's Vintage Fair — London, Canada Water](https://www.loulousvintagefair.com/) | fair | London | Last listed for Sun 15 Nov 2026, 11am-4pm (whether it ran i… | closed | Pitch fee not published; Eventaly shows stall types and prices only after you l… | — |
 | 4 | [Lou Lou's Vintage Fair — Manchester](https://www.loulousvintagefair.com/) | fair | Manchester | Last held Sun 22 Nov 2026, 11am-4pm, Victoria Baths. No nex… | closed | Pitch fee not published; Eventaly shows stall types and prices only after you l… | — |
 | 4 | [Old Spitalfields Market (incl. Thursday Antiques & Vintage Market)](https://oldspitalfieldsmarket.com/become-a-trader) | market | London | Stalls 7 days a week; Antiques Market every Thursday 8am-5p… | rolling | Day rates not published by the market (the 2026 trader pack covers stall spec o… | — |
-| 3 | [Go East Vintage — Rope Walk Festive Fridays (Maltby Street)](https://linktr.ee/go.east.vintage) | market | London | 11 Dec 2026 | open | No fixed pitch fee: 12.5% of gross sales (card payments only; report takings at… | 1 pc |
-| 3 | [Craft & Flea — London, Canada Water](https://eventaly.com/event/london-canada-waters-craft-flea/) | fair | London | 12 Dec 2026 | open | Pitches 6ft x 3ft table top, 6ft x 6ft or 12ft x 6ft; table hire optional. Lond… | — |
-| 3 | [The Lazy Flea (Chiswick, Wandsworth and West London venues)](https://www.lazyflea.co.uk/) | market | London | 12 Dec 2026 | closed | Not published. Pitch booking sits behind the approved-trader login. | — |
+| 3 | [Go East Vintage — Rope Walk Festive Fridays (Maltby Street)](https://linktr.ee/go.east.vintage) | market | London | 18 Dec 2026 | open | No fixed pitch fee: 12.5% of gross sales (card payments only; report takings at… | 1 pc |
 | 3 | [Thriftmas Market (Hackney Flea Market / DIY Art Market)](https://www.eventbrite.co.uk/e/thriftmas-market-tickets-1992335582359) | market | London | 19 Dec 2026 | open | Not published. hackneyfleamarket.com blocks automated fetches, so the pitch fee… | — |
+| 3 | [The Lazy Flea (Chiswick, Wandsworth and West London venues)](https://www.lazyflea.co.uk/) | market | London | 03 Jan 2027 | closed | Not published. Pitch booking sits behind the approved-trader login. | — |
 | 3 | [Go East Vintage at Doodle Bar Arches (Bermondsey)](https://linktr.ee/go.east.vintage) | market | London | 16 Jan 2027 | open | Single pitch (8ft x 8ft) £65 per day; double (16ft x 8ft) £130 per day; table h… | 1 pc |
 | 3 | [Sandown Antiques, Home & Interiors Fair](https://www.sunburyantiques.com/sandown/) | market | London | 17 Jan 2027 | open | Inside tabletop pitch (6ft x 2.5ft table supplied) £85 incl. VAT per fair, extr… | 2 pc |
 | 3 | [The Decorative Antiques & Textiles Fair](https://decorativefair.com/winter-fair/) | fair | London | 19 Jan 2027 | rolling | Stand fees not published | — |
 | 3 | [Go East at Eastway Baths — Vintage, Creatives & Makers (Hackney Wick)](https://linktr.ee/go.east.vintage) | market | London | 23 Jan 2027 | open | Per day: tabletop under a shared gazebo, bring your own table, £45; tabletop wi… | 1 pc |
 | 3 | [Playing Outside Market — Valentine's Market (Corner Corner, Canada Water)](https://linktr.ee/shaw22) | market | London | 13 Feb 2027 | closed | Waitlist form: half 3ft shared table £45; full 6ft table £85. Extra display (ra… | 1 pc |
+| 3 | [Craft & Flea — London, Canada Water](https://eventaly.com/event/london-canada-waters-craft-flea/) | fair | London | 14 Feb 2027 | open | Pitches 6ft x 3ft table top, 6ft x 6ft or 12ft x 6ft; table hire optional. Lond… | — |
 | 3 | [Brick Lane Flea Market (Truman Markets, 106 Commercial Street)](https://www.eventbrite.co.uk/e/brick-lane-flea-market-tickets-2000439988857) | market | London | 20 Feb 2027 | open | Not published on the form. | — |
 | 3 | [Midcentury Modern (Dulwich)](https://www.modernshows.com/shows/dulwich-1/) | fair | London | 21 Mar 2027 | open | Stand fee not published; ask petra@modernshows.com (midcentury section) | — |
 | 3 | [The Classic Car Boot Sale](https://www.classiccarbootsale.co.uk/) | fair | London | 24 Apr 2027 | open | Not published on the site. A 'trade with us' deck is linked (Adobe-hosted, unre… | — |
 | 3 | [So Last Century Vintage Market at Dulwich Picture Gallery](https://www.solastcenturyfair.co.uk/traders) | market | London | 20 Jun 2027 | opens-later | Stand fee not published. | — |
+| 3 | [The Textile Society — London Antique & Vintage Textile Fair](https://www.textilesociety.org.uk/event/london-antique-vintage-textile-fair-2) | fair | London | 17 Oct 2027 | unknown | Stand fee not published on the event page; ask atflondon@textilesociety.org.uk.… | — |
 | 3 | [Alfies Antique Market](https://alfiesantiques.com/dealers-at-alfies/) | arcade | London | Permanent; open Tue-Sat 10am-6pm | rolling | Stand/cabinet rent not published; ask the Management Office (020 7723 6066) | — |
 | 3 | [Altrincham Market (covered market, incl. vintage)](https://visitaltrincham.com/business-directory/altrincham-market/) | market | Manchester | Covered market runs Tue, Fri, Sat and Sun | rolling | Not published | — |
 | 3 | [Appear Here (short-let pop-up marketplace)](https://www.appearhere.com/destinations/london) | popup | London | Always-on marketplace; book by the day, week, month or year | rolling | Varies by listing. Homepage examples on 23 Nov 2026: from £99/day (Kingsland Ro… | — |
@@ -144,6 +140,7 @@ Break-even is pitch fee ÷ £84 contribution per piece (D14).
 | 2 | [Hackney Flea Market (monthly, Abney Public Hall)](https://www.eventbrite.co.uk/e/hackney-flea-market-tickets-1718407907309) | market | London | 09 Jan 2027 | unknown | Not published | — |
 | 2 | [The Big South London Flea (Unit 8, Copeland Park, Peckham)](https://www.eventbrite.co.uk/e/the-big-south-london-flea-tickets-1984116401568) | market | London | 16 Jan 2027 | unknown | Not published | — |
 | 2 | [Peckham Salvage Yard (Hackney Flea Market, Copeland Park)](https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-1984116759639) | market | London | 17 Jan 2027 | unknown | Not published. | — |
+| 2 | [Midcentury Market — London, Canada Water (Lou Lou's Midcentury Markets)](https://www.loulousvintagefair.com/) | fair | London | 28 Feb 2027 | open | Not published; Eventaly shows stall types and prices only after you log in. | — |
 | 2 | [Wimbledon Homes & Antiques Fair (Sunbury Antiques)](https://www.sunburyantiques.com/wimbledon/) | market | London | 04 Apr 2027 | open | Outside pitches only, cash on the day or BACS in advance: car £45, standard van… | 1 pc |
 | 2 | [Afflecks — trader units](https://afflecks.com/pages/space-to-let) | arcade | Manchester | Always-on (Mon–Fri 10:30–6, Sat 10–6, Sun 11–5) | rolling | Weekly licence fee, inclusive of VAT, utilities and business rates; amount not… | — |
 | 2 | [BOXPARK Shoreditch one-week pop-up unit](https://www.appearhere.co.uk/spaces/boxpark-1-week-retail-pop-up) | popup | London | One-week bookings: keys Monday 5pm, trade Tue-Sun, return k… | unknown | £1,000 + VAT per week (300 sq ft unit) incl. service charge, electricity and co… | 12 pc |
@@ -161,6 +158,7 @@ Break-even is pitch fee ÷ £84 contribution per piece (D14).
 | 2 | [Pop Up Vintage Fairs London](https://www.popupvintagefairs.co.uk/) | fair | London | No dates: the homepage still says "2025 Dates Coming Soon!"… | unknown | Not published. Visitor entry £4 (£3 NUS) at The Engine Rooms. | — |
 | 2 | [St Nicholas Market — indoor stalls (Glass Arcade / Exchange)](https://www.bristol.gov.uk/st-nicholas-markets/trade-with-us) | arcade | Bristol | Always-on (permanent stalls) | rolling | Varies by stall; set out in each vacancy's guidance pack | — |
 | 2 | [The Barras Market — pop-up stalls](https://market.barrowland.co.uk/blogs/the-barras/pop-up-permanent) | market | Glasgow | Every Sat and Sun, 10am–4pm | rolling | £15 per day for a pop-up stall (from an undated blog post) | 1 pc |
+| 2 | [The Spotlight Market (MKII Studios, Clapton)](https://thespotlightmarket.com/) | fair | London | Last held Fri 4 Dec 2026 (4-8pm) and Sat 5 Dec 2026 (10am-5… | rolling | Not published; discussed after approval. | — |
 | 2 | [The Vintage Village — Stockport Market Hall](https://www.vintagevillagestockportmarket.co.uk/) | fair | Manchester | Sundays, about 10:00-16:00. FleaMapket says it runs "one Su… | unknown | Not published | — |
 | 2 | [Tobacco Factory Sunday Market](https://tobaccofactory.com/sunday-market/) | market | Bristol | Weekly Sundays; Eventaly lists 18 Oct, 25 Oct, 1 Nov, 8 Nov… | open | £38 for a carport pitch of about 2m x 2m per Sunday (other pitches £32–£44); no… | 1 pc |
 | 2 | [Walthamstow Flea Market (Big Penny Social)](https://www.eventbrite.co.uk/o/hackney-flea-maket-4527233341) | market | London | "Select Sundays", 11am-5pm. The last listed date was Sun 8… | unknown | Not published | — |
@@ -223,6 +221,7 @@ Kept so the weekly run doesn't rediscover them.
 - [Vintage Home Show — Primrose Hill (Ginger Biscuit Events)](https://www.tickettailor.com/events/gingerbiscuitevents/2421396) (London) — An interiors show. The listing names "furniture, ceramics, art, homewares and records" from roughly the 1930s to 1990s; jewellery and fashion are not mentioned…
 - [Vintage Kilo Sale — Brighton](https://www.eventbrite.co.uk/e/brightons-vintage-kilo-sale-tickets-1985593228798) (Brighton) — Kilo sales here and in Manchester and Bristol are organiser-stocked, sold by weight, with no external-trader application route on any listing. The prelovedkilo…
 - [Wasps Artists & Makers Market (The Briggait, Glasgow)](https://portal.waspsstudios.org.uk/news/) (Glasgow) — An artists-and-makers market run by a studio provider for people selling their own work. The 2024 open call page now returns 404.
+- [Wembley Park Market (Popupfinder trader registration)](https://www.tickettailor.com/events/popupfindercouk/2394311) (London) — The registration page says "No Jewellery Traders." It invites vintage sellers, but not jewellery. Separate from the Wembley Park Festive Market Jotform (Pop Up…
 - [mi cubic Winter Christmas Market (Dalston)](https://www.instagram.com/mi.cubic/) (London) — Organiser (Izu) replied on 29 Nov 2026 with the seller pack: booth £185 (early-bird honoured), table £16, £50 deposit, all three days available. The seller agr…
 
 <!-- generated:end -->

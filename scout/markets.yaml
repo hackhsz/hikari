@@ -1654,7 +1654,7 @@ markets:
   fit: 3
   why: Design-aware audience and a vetted vendor list, and jewellery is explicitly allowed, but it is peripheral
     to Pamono's buyers. Net per £180 cannot be computed (commission unpublished).
-  checked: 2026-11-16
+  checked: 2026-12-14
   sources: ['https://www.pamono.com/becomeavendor-2', 'https://www.pamono.com/becomeavendor', 'https://www.pamono.eu/help']
   decision: new
   our_notes: null
@@ -1672,9 +1672,7 @@ markets:
   apply: {status: rolling, deadline: null, opens: null}
   window: null
   fee_gbp: 40
-  cost: 'Subscription. The packages page mentions no commission, but does not explicitly confirm there is none.
-    New dealers start on a 3-month trial: £130 for 120 items. Gold is £40/month billed £480/yr (480 items/yr). Silver
-    is £130/yr for 50 items. Optional PayPal facility costs £25 one-off.'
+  cost: 'Subscription. The packages page mentions no commission, but does not explicitly confirm there is none. New dealers start on a 3-month trial: £130 for 120 items; renewals are 6 months £250 (240 items) or 12 months £480 (480 items, the "£40 per month" Gold package). Silver is £130/yr for 50 items. Uploads over quota cost £1 per item. Optional PayPal facility costs £25 one-off.'
   commission_pct: null
   requires: [Established dealer with a verifiable trade track record, Not open to the public; acceptance and renewal
       at Antiques Atlas's discretion, 3-month trial period]
@@ -1684,7 +1682,7 @@ markets:
   why: Genuinely vetted UK trade site that already carries 1980s Dior costume jewellery at £75–345, and no commission
     is mentioned (confirm on application). If there is none, £180 pays out £180 minus payment fees, about £84 contribution,
     less a £40/month fixed fee. The audience is narrow and not brand-enhancing for an editorial label.
-  checked: 2026-11-16
+  checked: 2026-12-14
   sources: ['https://www.antiques-atlas.com/selling/packages/', 'https://www.antiques-atlas.com/antiques/jewellery/french']
   decision: new
   our_notes: null
@@ -1974,8 +1972,8 @@ markets:
   organiser: The Lazy Flea (team@lazyflea.co.uk)
   url: https://www.lazyflea.co.uk/
   apply_url: https://www.lazyflea.co.uk/traders
-  dates: Sat-Sun 12-13 Dec 2026, Christmas Market, Chiswick House, 10:30-16:00. More dates TBC. Last held Sat-Sun 14-15 Nov 2026, Ferrier Street, Wandsworth
-  next_date: 2026-12-12
+  dates: 'Next: Sun 3 Jan 2027, Chiswick Town Hall, 10:30-16:00 (the calendar gives no year; it follows the 12-13 Dec listing, and 3 Jan 2027 is a Sunday). "More dates TBC". Last held Sat-Sun 12-13 Dec 2026, Christmas Market, Chiswick House.'
+  next_date: 2027-01-03
   apply: {status: closed, deadline: null, opens: null}
   window: No published cycle. The Trade With Us page says applications are closed and that reopening will be announced
     on their social media (Instagram @thelazyflea). Approved traders then book individual pitches through a trader
@@ -1991,7 +1989,7 @@ markets:
     names "one-of-a-kind jewellery pieces" alongside furniture, homeware and clothing, and its traders are vintage
     dealers rather than makers. Press listings (not verified) put the Chiswick House edition at 60+ traders. A plausible
     test where jewellery is an add-on to a homeware crowd. Fee unknown; closed to new traders for now.
-  checked: 2026-11-23
+  checked: 2026-12-14
   sources: ['https://www.lazyflea.co.uk/', 'https://www.lazyflea.co.uk/traders', 'https://www.lazyflea.co.uk/calendar-1',
     'https://www.lazyflea.co.uk/about', 'https://chiswickhouseandgardens.org.uk/event/the-lazy-flea/']
   decision: applied
@@ -2223,7 +2221,7 @@ markets:
   organiser: Lou Lou's Vintage Fair
   url: https://www.loulousvintagefair.com/
   apply_url: https://eventaly.com/event/lou-lous-london-canada-water/
-  dates: Last listed for Sun 15 Nov 2026, 11am-4pm (whether it ran is unconfirmed; it had dropped off the organiser's listings by 9 Nov). No further London date announced as of 16 Nov 2026.
+  dates: Last listed for Sun 15 Nov 2026, 11am-4pm (whether it ran is unconfirmed). No Lou Lou's vintage fair date in London for 2027 as of 14 Dec 2026. The only 2027 London date on loulousvintagefair.com is the separate Midcentury Market at Corner Corner (Sun 28 Feb 2027; also Sat 3 Apr 2027 on Eventaly), a homewares-led event tracked as midcentury-market-london-canada-water.
   next_date: null
   apply: {status: closed, deadline: null, opens: null}
   window: Each event needs its own application on Eventaly; replies usually within 10 working days, and the stall
@@ -2233,12 +2231,12 @@ markets:
   commission_pct: null
   requires: [Eventaly trader account, Separate application per event, Pitch fee paid by the invoice deadline, Public
       and product liability insurance recommended (not required)]
-  watch_out: 'As of 16 Nov 2026 the Eventaly event page says "This event does not currently have any bookable dates available", and the organiser''s homepage 2026 events list (to 6 Dec) and Eventaly ''All future events'' list have no London date. Watch both for a 2027 London edition. Era focus: the Eventaly call invites "traders specialising in vintage fashion from the 1920s - 1980s", so apply only with pieces datable to 1989 or earlier (much of the Dior logo stock looks 1990s-2000s). Stock must match what the application describes; unapproved items can get a trader removed. Fees are non-refundable and non-transferable; trader cancellations need a replacement trader plus a £20 fee.'
+  watch_out: 'On 14 Dec 2026 the Eventaly event page still says "This event does not currently have any bookable dates available", and Lou Lou''s Eventaly organiser page lists only Leeds, Leicester, Lincoln, Manchester, Nottingham, Portsmouth and Sheffield. Watch both for a 2027 London edition. Do not confuse it with the Midcentury Market at the same venue (1940s-1970s furniture and homewares). Era focus: the Eventaly call invites "traders specialising in vintage fashion from the 1920s - 1980s", so apply only with pieces datable to 1989 or earlier (much of the Dior logo stock looks 1990s-2000s). Stock must match what the application describes; unapproved items can get a trader removed. Fees are non-refundable and non-transferable; trader cancellations need a replacement trader plus a £20 fee.'
   fit: 4
   why: The same curated Lou Lou's vintage fair as the Manchester entry, but in London with no travel. Resellers
     are its whole model and jewellery is a listed category. Held back from 5 by the broad 'affordable vintage' crowd
     and the unknown fee. Missed by run 1, which found no London edition.
-  checked: 2026-11-16
+  checked: 2026-12-14
   sources: ['https://www.loulousvintagefair.com/', 'https://eventaly.com/event/lou-lous-london-canada-water/', 'https://eventaly.com/organiser/lou-lous-vintage-market/',
     'https://www.loulousvintagefair.com/trader-terms-and-conditions']
   decision: shortlist
@@ -2285,8 +2283,8 @@ markets:
   organiser: Craft & Flea
   url: https://eventaly.com/event/london-canada-waters-craft-flea/
   apply_url: https://eventaly.com/event/london-canada-waters-craft-flea/
-  dates: Sat 12 and Sun 13 Dec 2026 (Christmas). Opening times not listed. Sat 14 and Sun 15 Nov 2026 have passed.
-  next_date: 2026-12-12
+  dates: Sun 14 Feb 2027 (Valentine's Day) is the only date on the Eventaly page on 14 Dec 2026; opening times not listed. The Sat-Sun 12-13 Dec 2026 Christmas dates and 14-15 Nov 2026 have passed.
+  next_date: 2027-02-14
   apply: {status: open, deadline: null, opens: null}
   window: Per-date applications on Eventaly ("Send Application" is live with dates selectable). No deadline stated.
     At other venues they curate with category quotas, reply in a couple of working weeks and keep a reserve list.
@@ -2296,13 +2294,10 @@ markets:
     by venue.
   commission_pct: null
   requires: [Eventaly trader profile, Separate application per date]
-  watch_out: Makers-led market; the Eventaly page says nothing on whether vintage jewellery resellers are accepted, and jewellery is usually a crowded quota category. The 12-13 Dec Christmas dates fall the same weekend as Lazy Flea's Chiswick House Christmas Market and Go East Strongroom (Sat 12 Dec).
+  watch_out: Eventaly now bills it as "Craft & Flea's Makers Market at Corner Corner" and says nothing on whether vintage jewellery resellers are accepted; jewellery is usually a crowded quota category. 14 Feb falls the day after Playing Outside's Valentine's Market at the same venue (Sat 13 Feb) and the same weekend as Hackney Flea (Sat 13 Feb). Prices sit behind the Eventaly login.
   fit: 3
-  why: A new London edition of the Craft & Flea format already tracked at fit 3 in Manchester and Glasgow, with
-    no travel and two Christmas dates still open. Curated, Instagram-literate crowd, but a craft-and-flea audience
-    with lower price expectations, and resale sits at the edge of who they recruit. The fee is null because London
-    prices sit behind the Eventaly login.
-  checked: 2026-11-30
+  why: A London edition of the Craft & Flea format already tracked at fit 3 in Manchester and Glasgow, with no travel, and its next date is Valentine's Day itself (Sun 14 Feb 2027), a gifting peak. Curated, Instagram-literate crowd, but a makers-led craft-and-flea audience with lower price expectations, and resale sits at the edge of who they recruit. The fee is null because London prices sit behind the Eventaly login.
+  checked: 2026-12-14
   sources: ['https://eventaly.com/event/london-canada-waters-craft-flea/', 'https://eventaly.com/organiser/craft-flea/']
   decision: new
   our_notes: null
@@ -2390,24 +2385,18 @@ markets:
   organiser: Go East Vintage (@go.east.vintage; goeast.uk)
   url: https://linktr.ee/go.east.vintage
   apply_url: https://docs.google.com/forms/d/e/1FAIpQLSc5JyQylnqcezNVYiee_AFA_HnfacY4grdQVHQZ2ucZSKbLnQ/viewform
-  dates: 'Sat-Sun 6-7 Feb 2027 and 3-4 Apr 2027 (the booking form''s ''Upcoming Dates''). Last held Sat-Sun 5-6 Dec 2026. On 7 Dec 2026 the form''s date question offers only 3-4 Apr 2027: 6-7 Feb is announced but not selectable. Friday set-up is offered.'
-  next_date: 2027-02-06
+  dates: 'Sat-Sun 10-11 Apr 2027 is the only date on the booking form on 14 Dec 2026 ("Upcoming Dates: 10-11 April 2027"). The 6-7 Feb and 3-4 Apr 2027 dates shown on 7 Dec have been dropped from the form, and no February Wapping date appears on Go East''s linktree or its ma.to listing. Last held Sat-Sun 5-6 Dec 2026. Friday set-up is offered.'
+  next_date: 2027-04-10
   apply: {status: open, deadline: null, opens: null}
-  window: Book each event on the trader booking form. Go East reviews applications for curation, then sends availability and payment details. Saturday pitches are sold only as part of a full weekend, Sunday-only bookings are allowed, and full-weekend bookings get priority. The form warns of 'High Demand — Limited Spaces'. On 7 Dec 2026 only 3-4 Apr 2027 can be selected; for 6-7 Feb ask Go East or watch the linktree for the form to add it.
-  fee_gbp: 70
-  cost: Single pitch (8ft x 8ft) £70 per day; double (16ft x 8ft) £140 per day; table hire £10 per table per day.
-    A full weekend on a single pitch is £140 plus tables.
+  window: Book each event on the trader booking form (now titled "Wapping Power Station New Trader Booking"). Go East reviews applications for curation, then sends availability and payment details. Saturday pitches are sold only as part of a full weekend, Sunday-only bookings are allowed, and full-weekend bookings get priority. The form warns of 'High Demand — Limited Spaces'. On 14 Dec 2026 only 10-11 Apr 2027 can be selected.
+  fee_gbp: 92
+  cost: Single pitch (8ft x 8ft) £92 per day; double (16ft x 8ft) £147 per day (up from £70 / £140 on 7 Dec 2026); table hire £5 per table per day (was £10); optional gazebo hire £15 per day (3m x 3m) or £30 per day (larger size; the form labels it 6x3, its text says 6m x 6m). A full weekend on a single pitch is £184 plus tables.
   commission_pct: null
-  requires: ['Booking form: full name, business address for invoicing, email, Instagram, phone', Category (the options
-      include 'Vintage Jewellery' and 'Vintage Accessories'), 'Dates, full weekend or Sunday only, pitch size, indoor
-      or courtyard preference, Friday set-up, power, tables', Pay in full or a 25% deposit after approval; deposits
-      are non-refundable and non-transferable, 'Agreement that all items sold are authentic, plus Go East''s Safe
-      Space For All policy and payment terms', Public liability insurance (Go East's general new-trader form asks
-      whether you hold it)]
-  watch_out: For 5-6 Dec 2026 Go East offered courtyard spaces only (reply of 16 Nov 2026) and asked for photos of the stock; indoor space is 'allocated based on curation, availability and the overall balance of the market', so expect the same question for 2027. A February courtyard is cold and poor for small jewellery. Deposits are non-refundable.
+  requires: ['Booking form: full name, business address for invoicing, email, Instagram, phone', Category (the options include 'Vintage Jewellery' and 'Vintage Accessories'), 'Dates (10-11 Apr 2027 only), full weekend or Sunday only, pitch size, indoor or courtyard preference, Friday set-up, power, tables, gazebo hire', Pay in full or a 25% deposit after approval; deposits are non-refundable and non-transferable, 'Agreement that all items sold are authentic, plus Go East''s Safe Space For All policy and payment terms', Public liability insurance (Go East's general new-trader form asks whether you hold it)]
+  watch_out: For 5-6 Dec 2026 Go East offered courtyard spaces only (reply of 16 Nov 2026) and asked for photos of the stock; indoor space is 'allocated based on curation, availability and the overall balance of the market', so expect the same question for April. The February 2027 edition has disappeared from the form, so there is no Valentine's-window Wapping date. Pitch prices rose by about a third between 7 and 14 Dec. Deposits are non-refundable.
   fit: 4
-  why: 'A young, destination vintage crowd in a standout venue. Go East calls it ''a curated vintage market only'', featured by Time Out and Secret London, with visitors ''who come specifically to shop''. ''Vintage Jewellery'' is a named category, and you book day or weekend pitches with no long commitment. At £70 a day, break-even is under 1 piece. One weakness: the flea framing and likely lower price frame. Next edition 6-7 Feb 2027 is announced, but the form currently books only 3-4 Apr 2027.'
-  checked: 2026-12-07
+  why: 'A young, destination vintage crowd in a standout venue. Go East calls it ''a curated vintage market only'', featured by Time Out and Secret London, with visitors ''who come specifically to shop''. ''Vintage Jewellery'' is a named category, and you book day or weekend pitches with no long commitment. At £92 a day, break-even is about 1.1 pieces (2 pieces a day to clear it). One weakness: the flea framing and likely lower price frame. Next bookable edition is 10-11 Apr 2027; the 6-7 Feb date is gone.'
+  checked: 2026-12-14
   sources: ['https://linktr.ee/go.east.vintage', 'https://docs.google.com/forms/d/e/1FAIpQLSc5JyQylnqcezNVYiee_AFA_HnfacY4grdQVHQZ2ucZSKbLnQ/viewform',
     'https://ma.to/venue/go.east.vintage', 'https://www.eventbrite.co.uk/e/go-east-vintage-festive-weekender-at-wapping-power-station-tickets-2002378564188']
   decision: applied
@@ -2422,9 +2411,9 @@ markets:
   organiser: Go East Vintage (@go.east.vintage; goeast.uk)
   url: https://linktr.ee/go.east.vintage
   apply_url: https://forms.gle/Vr4wiyxfeXEbtubJ9
-  dates: 'Sat 12 Dec 2026, daytime market 11am-4pm: the only date on the booking form and the linktree on 7 Dec 2026. Last held Sat 14 Nov 2026 (evening market 5pm-9pm). Go East says it runs this ''as a regular event''; no 2027 date published yet.'
+  dates: Last held Sat 12 Dec 2026, daytime market 11am-4pm (and Sat 14 Nov 2026, evening). On 14 Dec 2026 the booking form says "The Strongroom Christmas Market on 12 December 2026 has ended. There are no current dates available on this booking form" and points to goeast.uk. No 2027 Strongroom date published.
   next_date: null
-  apply: {status: open, deadline: null, opens: null}
+  apply: {status: closed, deadline: null, opens: null}
   window: Book on the Strongroom trader booking form. Every application is reviewed for 'a strong, well-balanced
     curation', and a booking is confirmed only once you are sent a payment request and pay it. 'Spaces are limited
     and first come, first served.'
@@ -2442,7 +2431,7 @@ markets:
     says it is looking for jewellery sellers by name, the market is curated, and vintage resellers are its core.
     At £50, break-even is under 1 piece, with no commitment beyond one Saturday. One weakness: short hours and a
     vintage-and-makers mix that pulls the price frame down.'
-  checked: 2026-12-07
+  checked: 2026-12-14
   sources: ['https://linktr.ee/go.east.vintage', 'https://forms.gle/Vr4wiyxfeXEbtubJ9', 'https://ma.to/venue/go.east.vintage',
     'https://www.eventbrite.co.uk/e/go-east-vintage-christmas-night-market-at-strongroom-tickets-2004126760089']
   decision: accepted
@@ -2569,7 +2558,7 @@ markets:
   watch_out: Truman Markets said on 11 Nov 2026 that the November flea was at capacity, especially for jewellery traders, and invited us to apply for February via the form. Single-day bookings may not be accommodated. No fee is stated, so the cost is unknown until Truman replies. 20-21 Feb falls the weekend after Valentine's Day.
   fit: 3
   why: A weekend vintage event by the same team as Brick Lane Vintage Market, on the Spitalfields/Brick Lane strip the owner wants, and the organiser lists 'vintage trinkets, clothes and jewellery'. That makes it the day-stall alternative to the full, 7-day vintage market. The February 2027 form is now open; the fee is still unpublished (null).
-  checked: 2026-12-07
+  checked: 2026-12-14
   sources: ['https://docs.google.com/forms/d/e/1FAIpQLSd5xQti80hN3LZmuz8xntGkwm615344LyUbn7ygITk3oZuxuw/viewform', 'https://www.eventbrite.co.uk/e/brick-lane-flea-market-tickets-2000439988857', 'https://www.eventbrite.co.uk/o/31510426709', 'https://www.trumanbrewery.com/web/upcoming-events.pl']
   decision: applied
   our_notes: November full (11 Nov reply). Apply for February via the form in apply_url.
@@ -2645,10 +2634,10 @@ markets:
   organiser: So Last Century (since 2015; also runs Catford, Dulwich, Beckenham and Deptford events)
   url: https://www.solastcenturyfair.co.uk/traders
   apply_url: null
-  dates: 'Next: Sun 7 Mar 2027 (Mother''s Day UK), marked "bookings opening soon" on 7 Dec 2026 (it was "Not yet open for bookings" on 30 Nov). Last held Sun 29 Nov 2026, 10:30am-4pm (it was "sold out - waiting list only"). No later Goldsmiths date is listed; the Traders page runs to Oct 2027 (Beckenham, Dulwich and Catford dates).'
+  dates: 'Next: Sun 7 Mar 2027 (Mother''s Day UK), still marked "bookings opening soon" on 14 Dec 2026 (it was "Not yet open for bookings" on 30 Nov). Last held Sun 29 Nov 2026, 10:30am-4pm (it was "sold out - waiting list only"). No later Goldsmiths date is listed; the Traders page runs to Dec 2027 (Beckenham, Dulwich and Catford dates).'
   next_date: 2027-03-07
   apply: {status: opens-later, deadline: null, opens: null}
-  window: Email applications. Each date shows its availability on the Traders page. On 7 Dec 2026 the 7 Mar 2027 Goldsmiths fair changed to "bookings opening soon", the only 2027 date not marked "Not yet open for bookings". Re-check weekly for it to open.
+  window: Email applications. Each date shows its availability on the Traders page. Since 7 Dec 2026 the 7 Mar 2027 Goldsmiths fair has shown "bookings opening soon" (unchanged on 14 Dec), the only 2027 date not marked "Not yet open for bookings". Re-check weekly for it to open.
   fee_gbp: null
   cost: Stand fee not published. Visitor entry at Catford was £4 on the door, £3 in advance.
   commission_pct: null
@@ -2663,7 +2652,7 @@ markets:
   why: A one-day indoor fair with 50+ hand-picked vintage traders in a university Great Hall, giving a young South
     London and student crowd. The 7 Mar 2027 edition falls on Mother's Day itself, the jewellery-gifting peak. The
     weaknesses are the probably lower price frame and the 25-year age rule. The stand fee is not published (null).
-  checked: 2026-12-07
+  checked: 2026-12-14
   sources: ['https://www.solastcenturyfair.co.uk/traders', 'https://www.solastcenturyfair.co.uk/next-events', 'https://www.ianvisits.co.uk/calendar/?p=435526',
     'https://www.gold.ac.uk/calendar/?id=16267']
   decision: applied
@@ -2930,7 +2919,7 @@ markets:
   why: Indoor, last full weekend before Christmas, in Stoke Newington's young, style-conscious crowd. Over 60 traders,
     'from vintage sellers and emerging designers to jewellers and ceramic artists', so resellers and jewellery are
     both in the mix. Held at 3 rather than 4 because of the thrift/affordability framing and an unknown fee.
-  checked: 2026-11-16
+  checked: 2026-12-14
   sources: ['https://www.eventbrite.co.uk/e/thriftmas-market-tickets-1992335582359', 'https://www.diyartmarket.com/',
     'https://www.eventbrite.co.uk/o/hackney-flea-maket-4527233341']
   decision: applied
@@ -3063,8 +3052,8 @@ markets:
   organiser: Pop Up Stalls (for Wembley Park)
   url: https://wembleypark.com/wembley-park-market/
   apply_url: https://form.jotform.com/263075080491355
-  dates: Sat-Sun 28-29 Nov, 5-6 Dec, 12-13 Dec; Sat 19 - Wed 23 Dec 2026 (13 trading dates in all; Sat-Sun 21-22 Nov has passed). Dates as listed on the festive-market Jotform, 23 Nov 2026
-  next_date: 2026-12-12
+  dates: 'Remaining: Sat 19, Sun 20, Mon 21, Tue 22 and Wed 23 Dec 2026 (the season ends Wed 23 Dec). All earlier dates (21 Nov - 13 Dec) have passed. The Jotform still lists all 13 dates and says "Minimum booking is FOUR trading days", so only the last five remain bookable in practice. After 23 Dec set next_date null and apply closed.'
+  next_date: 2026-12-19
   apply: {status: open, deadline: null, opens: null}
   window: 'Wembley Park''s market FAQ: ''traders are welcome to apply ... email hello@popupstalls.co.uk''. Covers
     the year-round market; nothing festive-specific.'
@@ -3075,7 +3064,7 @@ markets:
   watch_out: 'Popup London (Katie) replied on 15 Nov 2026 inviting an application (2-day minimum at £100/day). But the Jotform, checked 23 Nov, now says the minimum is FOUR trading days, names the organiser as "Market Quarter", and adds cheaper pitch types: shared table £65, half-corner £75 and corner £125 a day. Confirm the minimum with Katie before applying. Still needs a £5m public liability certificate.'
   fit: 4
   why: 'Raised from 2 to 4 on 16 Nov 2026: the organiser invited us, and the stall is covered and LED-lit, which suits small jewellery. Wembley Park footfall is broad rather than a young vintage crowd.'
-  checked: 2026-11-23
+  checked: 2026-12-14
   sources: ['https://wembleypark.com/wembley-park-market/', 'https://form.jotform.com/263075080491355', 'https://openartspaces.substack.com/p/join-wembley-christmas-market']
   decision: applied
   our_notes: Enquiry 15 Nov; Katie replied the same day inviting an application via the Jotform (needs a £5m PLI certificate).
@@ -3116,7 +3105,7 @@ markets:
   organiser: Go East Vintage (@go.east.vintage; goeast.uk), with Rope Walk / Maltby Street
   url: https://linktr.ee/go.east.vintage
   apply_url: https://docs.google.com/forms/d/e/1FAIpQLSfAau1CmnYXZ14a8CKpiHZmcziWbEK9OkEb1aSIODEfQSbh_g/viewform
-  dates: Fridays 11 Dec and 18 Dec 2026 remain (27 Nov and 4 Dec have passed; on 7 Dec the form lists only 11 and 18 Dec); trading 5:30-9pm, set-up from 3pm (ready by 5:15pm). Book either or both.
+  dates: Fri 18 Dec 2026 is the only date left (the form's description and date question list only "Friday 18 December 2026" on 14 Dec); trading 5:30-9pm, set-up from 3pm (ready by 5:15pm). 27 Nov, 4 Dec and 11 Dec have passed. Limited spaces still shown as 2 single gazebo pitches and 6 tabletops.
   next_date: 2026-12-18
   apply: {status: open, deadline: null, opens: null}
   window: One-off festive series. Booking form is live on the Go East linktree; submitting it is a booking request,
@@ -3139,7 +3128,7 @@ markets:
     the gifts it wants. Commission-only pricing means almost no downside, it runs one evening at a time, and it
     draws Maltby Street's young Bermondsey crowd. Held at 3, not 4, because it is outdoors at night in December
     and the crowd is food-and-gifts rather than designer vintage.
-  checked: 2026-12-07
+  checked: 2026-12-14
   sources: ['https://linktr.ee/go.east.vintage', 'https://docs.google.com/forms/d/e/1FAIpQLSfAau1CmnYXZ14a8CKpiHZmcziWbEK9OkEb1aSIODEfQSbh_g/viewform',
     'https://www.eventbrite.co.uk/e/go-east-at-ropewalk-festive-fridays-tickets-2004504274244', 'https://thenudge.com/london-christmas-markets/']
   decision: accepted
@@ -3625,7 +3614,7 @@ markets:
   watch_out: 'Waitlist only, with no guarantee of a space. The waitlist form says 80% of the curated line-up is POC-owned brands and artists, with 20% of spaces open to non-POC creatives, and asks ethnicity for curation. Maker-led: the no-AI note says "everything about your brand should be handmade and designed by you!", and "how is your work made?" offers only maker answers. The only vintage category is clothing. The example price range ("10-150") points to a lower price frame. When answering "what do you make?", describe curated vintage designer jewellery and never where it comes from. D3 gate.'
   fit: 3
   why: 'A Valentine''s-day market (Sat 13 Feb 2027) with a young, Instagram-led creative crowd (DJs, workshops), and the waitlist form explicitly wants "considered vintage rather than things you''d find on the high street". The fee is now published: a £45 half table breaks even at under 1 piece. Held at 3 because it is maker-led, vintage is a side category, the price frame is likely low, applications are closed to the waitlist, and most places are reserved for POC-owned brands. Verified on the organiser''s own linktree and forms.'
-  checked: 2026-12-07
+  checked: 2026-12-14
   sources: ['https://linktr.ee/shaw22', 'https://forms.gle/16bkzx3XKozoUTgH8', 'https://docs.google.com/forms/d/e/1FAIpQLSeTbkFOPAY4pHBWEuvuoV3sVribvu1D6jgV3TFeg6pb09uSmQ/viewform',
     'https://ma.to/venue/shaw.22', 'https://ma.to/event/playing-outside-valentines-market-13-feb-2027']
   decision: new
@@ -3727,5 +3716,131 @@ markets:
     London Flea is the better test at this venue.
   checked: 2026-12-07
   sources: ['https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-1984116759639', 'https://www.eventbrite.co.uk/o/hackney-flea-maket-4527233341']
+  decision: new
+  our_notes: null
+
+- id: textile-society-london-fair
+  name: The Textile Society — London Antique & Vintage Textile Fair
+  type: fair
+  city: London
+  where: Chelsea Old Town Hall, King's Road, London SW3 5EE (indoor)
+  organiser: The Textile Society
+  url: https://www.textilesociety.org.uk/event/london-antique-vintage-textile-fair-2
+  apply_url: null
+  dates: 'Next: Sun 17 Oct 2027, 10am-4.30pm (priority entry from 10am for early bird, trade and Society members;
+    general entry and students from 11.30am). Admission £5-£15.'
+  next_date: 2027-10-17
+  apply: {status: unknown, deadline: null, opens: null}
+  window: Annual autumn fair in London (the Manchester sister fair is in June). The event page sends stand enquiries
+    to John, the London Fair Coordinator, at atflondon@textilesociety.org.uk; no booking form, status or deadline
+    is published.
+  fee_gbp: null
+  cost: Stand fee not published on the event page; ask atflondon@textilesociety.org.uk. (Manchester stands are from
+    £110.)
+  commission_pct: null
+  requires: [Email atflondon@textilesociety.org.uk (London Fair Coordinator) to ask about a stand]
+  watch_out: 'Textile-led: the page frames the stock as vintage fashion, antique textiles and costume "from the
+    18th century up to the 1960s and 70s", plus "unique fashion accessories". Jewellery is not named, and most Dior
+    logo pieces look 1990s-2000s, so only earlier pieces may suit; confirm jewellery is welcome when enquiring.
+    The ticket link still carries a 2026 Eventbrite slug and a search snippet gave 14 Oct 2027, so re-check the
+    date. Oct 2027 sits outside the current seasonal window. D3 gate.'
+  fit: 3
+  why: The London edition of the Textile Society fair (Manchester is tracked at fit 4), at Chelsea Old Town Hall
+    with no travel, drawing collectors, designers and stylists who pay proper prices for vintage fashion and accessories.
+    Held at 3 because textiles lead, jewellery isn't a named category, and the era frame (to the 1960s-70s) excludes
+    much of the current stock. Stand fee and booking status unknown (null). Not found by earlier runs.
+  checked: 2026-12-14
+  sources: ['https://www.textilesociety.org.uk/event/london-antique-vintage-textile-fair-2']
+  decision: new
+  our_notes: null
+
+- id: midcentury-market-london-canada-water
+  name: Midcentury Market — London, Canada Water (Lou Lou's Midcentury Markets)
+  type: fair
+  city: London
+  where: Corner Corner, Maritime Street, Canada Water, London SE16 7LL (indoor; same venue as Lou Lou's London,
+    Craft & Flea London and Playing Outside)
+  organiser: Midcentury Markets (the Lou Lou's Vintage Fair team; linked from loulousvintagefair.com)
+  url: https://www.loulousvintagefair.com/
+  apply_url: https://eventaly.com/event/midcentury-market-london-canada-water/
+  dates: Sun 28 Feb 2027 and Sat 3 Apr 2027, 11am-4pm (trader set-up from 9am). Both dates selectable on Eventaly
+    on 14 Dec 2026.
+  next_date: 2027-02-28
+  apply: {status: open, deadline: null, opens: null}
+  window: Apply per date on Eventaly ("Click on the date(s) to apply"). Lou Lou's says it reviews each event application
+    separately and aims to reply within 10 working days.
+  fee_gbp: null
+  cost: Not published; Eventaly shows stall types and prices only after you log in.
+  commission_pct: null
+  requires: [Eventaly trader account, Separate application per date, Authentic mid-century stock (1940s-1970s)]
+  watch_out: 'Homewares-led: the call invites "traders specialising in mid-century furniture, homewares and collectables
+    from the 1940s-1970s". Jewellery is not named, and the era rule excludes the 1990s-2000s Dior logo pieces; only
+    genuinely mid-century pieces (e.g. the better American makers) would fit. Not the same event as Lou Lou''s London
+    vintage (fashion) fair, which has no 2027 London date. D3 gate.'
+  fit: 2
+  why: A dated, low-commitment indoor market in Canada Water from the Lou Lou's team, on 28 Feb (a week before Mother's
+    Day) and 3 Apr 2027. It resolves the "Lou Lou's Midcentury Home Market" lead in sources.md. But the crowd comes
+    for 1940s-70s furniture and homewares, so designer costume jewellery sits at the edge and the era rule rules
+    out most of the stock. Fee unknown (null).
+  checked: 2026-12-14
+  sources: ['https://eventaly.com/event/midcentury-market-london-canada-water/', 'https://eventaly.com/organiser/midcenturymarkets/',
+    'https://www.loulousvintagefair.com/']
+  decision: new
+  our_notes: null
+
+- id: spotlight-market-clapton
+  name: The Spotlight Market (MKII Studios, Clapton)
+  type: fair
+  city: London
+  where: MKII Studios, 71 Powerscroft Road, Lower Clapton, London E5 0PT (indoor)
+  organiser: The Spotlight Market (thespotlightmarket@gmail.com)
+  url: https://thespotlightmarket.com/
+  apply_url: https://thespotlightmarket.com/pages/apply-now
+  dates: Last held Fri 4 Dec 2026 (4-8pm) and Sat 5 Dec 2026 (10am-5pm). A 27-28 Feb 2026 edition was reported by
+    the press (not verified on the site). No 2027 date published on 14 Dec 2026.
+  next_date: null
+  apply: {status: rolling, deadline: null, opens: null}
+  window: Apply any time by emailing thespotlightmarket@gmail.com with the subject "Application". Pricing is discussed
+    only once an application is approved. Two-day editions so far in February and December.
+  fee_gbp: null
+  cost: Not published; discussed after approval.
+  commission_pct: null
+  requires: ['Email with subject "Application": Instagram account, website if any, and a short message about yourself']
+  watch_out: The site bills it as a platform for "furniture and decorative antiques dealers in the trade" and wants
+    "strong individual sellers that deal in quality pieces that are distinctive and eye-catching". Jewellery and
+    fashion are not mentioned, so ask before applying. No 2027 date yet.
+  fit: 2
+  why: A curated, Instagram-native design market in Clapton for collectors and design enthusiasts, which matches
+    the design-aware buyer, but it is furniture- and decor-led with no jewellery category, so we would be the odd
+    stall out. Worth one email if a February 2027 edition appears. Fee unknown (null).
+  checked: 2026-12-14
+  sources: ['https://thespotlightmarket.com/', 'https://thespotlightmarket.com/pages/apply-now', 'https://theglassmagazine.com/the-spotlight-market-returns-to-east-london-this-february-2026/']
+  decision: new
+  our_notes: null
+
+- id: wembley-park-market-popupfinder
+  name: Wembley Park Market (Popupfinder trader registration)
+  type: market
+  city: London
+  where: Wembley Park Market, London HA9 0FJ (gazebo pitches)
+  organiser: Popupfinder Ltd (popupfinder.co.uk)
+  url: https://www.tickettailor.com/events/popupfindercouk/2394311
+  apply_url: https://www.tickettailor.com/events/popupfindercouk/2394311
+  dates: '"Multiple dates and times"; no dates are listed on the registration page.'
+  next_date: null
+  apply: {status: open, deadline: null, opens: null}
+  window: Register to trade on Popupfinder's Tickettailor page; minimum two-day booking, non-refundable.
+  fee_gbp: null
+  cost: Not shown on the registration page. The booking includes a gazebo, table and chair, and on-site parking.
+  commission_pct: null
+  requires: [Public liability insurance, Minimum two-day booking, Set-up completed by 9am]
+  watch_out: The registration page says "No Jewellery Traders." It invites vintage sellers, but not jewellery. Separate
+    from the Wembley Park Festive Market Jotform (Pop Up Stalls / Market Quarter, tracked as wembley-park-festive-market)
+    and from the Wembley Park Antiques & Vintage Market.
+  fit: 1
+  why: Ruled out on the organiser's own page, which excludes jewellery traders. Recorded so later runs don't rediscover
+    it.
+  checked: 2026-12-14
+  sources: ['https://www.tickettailor.com/events/popupfindercouk/2394311']
   decision: new
   our_notes: null

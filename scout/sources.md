@@ -90,6 +90,7 @@ Contents: [London](#london) · [Manchester, Bristol, Glasgow, Brighton](#manches
 - Classic Car Boot Sale trade deck (Adobe-hosted PDF): unreadable
 
 ### Leads not yet researched
+- Jumble & Pearls Valentine's fair: still unverified at run 10
 - Judy's now takes new traders through Local Stalls (an org-application link on judysvintagefair.com/traders) (run 8)
 - Playing Outside (Corner Corner, Canada Water): makers-led, but takes "considered vintage". Waitlist form https://forms.gle/16bkzx3XKozoUTgH8 (run 8)
 - Christmas 2026, checked at runs 5–6 with no trader route: Mercato Metropolitano, Westfield, Boxpark, Carnaby/Kingly Court, Brockley, Islington (the council takes proposals from organisers only), Duke of York Square (food only), Herne Hill (food and crafts). Check these again from June 2027.
@@ -98,7 +99,6 @@ Contents: [London](#london) · [Manchester, Bristol, Glasgow, Brighton](#manches
 - A Current Affair (high-end vintage fair, London debut March 2026): acurrentaffair.com is blocked by this environment's network rules
 - Not yet covered: student-union vintage fairs; So Last Century (Dulwich, Catford); Wembley Park; Go East's Ropewalk Festive Fridays form
 - Truman's Sunday Upmarket (now 7 days) and Backyard Market (arts and crafts): sites return 503 and no trader route is published (run 5)
-- Lou Lou's Midcentury Home Market, Canada Water (The Nest, Sun 1 Nov 2026): homeware-led, not on Lou Lou's Eventaly list
 
 ### Dead ends (don't re-check)
 - Antiques Anonymous: last held 2019; the Church Street Antiques Fair replaced it (run 2)
