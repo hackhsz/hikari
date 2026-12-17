@@ -39,7 +39,14 @@
         assign title = 'Vintage ' | append: product.vendor | append: ' ' | append: product.title
       endif
       assign tail = 'products.seo_tail' | t: house: product.vendor
-      assign desc = page_description | default: product.title | strip | append: ' ' | append: tail | truncate: 300
+      # The tail goes on only while the whole line fits what a search result shows (about 160 characters).
+      # Written product descriptions already end "Karineko Vintage, London."; with the tail they ran to ~195 and were cut mid-sentence.
+      assign desc = page_description | default: product.title | strip
+      assign desc_tailed = desc | append: ' ' | append: tail
+      if desc_tailed.size <= 160
+        assign desc = desc_tailed
+      endif
+      assign desc = desc | truncate: 300
       assign og_type = 'product'
       assign og_image = product.featured_image
     when 'collection'
