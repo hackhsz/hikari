@@ -643,6 +643,13 @@ const EVERGREEN = [
       : r.arriving.fromGreen > 8 ? "Shop by category arrives in an in-between green; the owner wants it full green as soon as it arrives"
       : r.risen > 8 ? "Shop by category isn't full green once it reaches the top"
       : r.end !== GREEN ? `the page ends ${r.end || "with no colour"}, not green` : r.top === GREEN ? "the page is green from the top" : null },
+  { name: "no empty screen", why: "every part of the home page has something in it; a part with nothing to show (Now reduced with no reduced pieces) must not leave a screen of white with only the scroll cue (owner, 2026-12-19)",
+    expression: `(() => [...document.querySelectorAll(".division")].map(d => {
+      const box = d.querySelector(".division-panel") || d;
+      const h = [...box.children].filter(c => !/division-cue|page-mark|page-end|division-space/.test(c.className)).reduce((n, c) => n + c.offsetHeight, 0);
+      return { id: d.id, parts: [...box.children].map(c => c.id).filter(Boolean).join("+"), h };
+    }))()`,
+    judge: r => !r ? "the page didn't answer" : (r.filter(d => d.h < 80).map(d => `${d.id} (${d.parts || "no part"}) is an empty screen`).join("; ") || null) },
 ];
 async function evergreen(cdp, url) {
   const problems = [];

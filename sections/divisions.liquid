@@ -6,7 +6,9 @@
   arrives (heading, then the pieces one after another, then its link, then its scroll cue).
 
   Parts are named by their element ids (or the end of them, for sections Shopify numbers: shelf-sale),
-  divisions split by "|", parts of one division joined by "+". A part that isn't on the page is skipped.
+  divisions split by "|", parts of one division joined by "+". A part that isn't on the page is skipped, and so
+  is one that prints nothing (owner 2026-12-19: a big white space above Shop by category, which was Now reduced
+  with no reduced pieces, still given a screen of its own with only the scroll cue in it).
 
   A scroll cue at the foot of every division (owner, 2026-11-20: "have the scroll button there, once
   only", then "every division"): it comes in last, takes you to whatever follows, and once the division
@@ -61,7 +63,7 @@
     function mark(cls) { var m = document.createElement('div'); m.className = cls; m.setAttribute('aria-hidden', 'true'); return m; }
     function build() {
       GROUPS.split('|').forEach(function (g) {
-        var parts = g.split('+').map(function (s) { return find(s.trim()); }).filter(Boolean);
+        var parts = g.split('+').map(function (s) { return find(s.trim()); }).filter(function (p) { return p && p.firstElementChild; });
         if (!parts.length) return;
         var first = parts[0], wraps = parts.map(function (p) { return p.closest('.shopify-section') || p; });
         var d = document.createElement('div');
