@@ -880,7 +880,8 @@
     }
     var first=document.querySelector('img[fetchpriority="high"]');
     if(!first||first.complete) setTimeout(go,0); else { first.addEventListener("load",go,{once:true}); first.addEventListener("error",go,{once:true}); }
-    window.addEventListener("scroll",go,{once:true,passive:true});
+    /* any scroll, the page's or one inside it (a swipe through a piece's photographs), brings them in */
+    document.addEventListener("scroll",go,{once:true,passive:true,capture:true});
     setTimeout(go,4000);
   }
 

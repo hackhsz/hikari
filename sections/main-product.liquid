@@ -61,7 +61,14 @@
       if spin.size > 1
         assign n_slides = n_slides | plus: 1
       endif
-      assign gal_sizes = '(max-width: 860px) 100vw, 58vw'
+      comment
+        Product pages on a phone on 4G (owner 2026-12-19, "fix everything"; site check: the piece's photograph,
+        the page's largest thing, at 6.2-6.6 s): a 3x phone asked for 1400px (the whole 1086px original,
+        158 KB) and three photographs below the screen came at the same time (167 KB). Now a phone asks for
+        about twice its width (832px on a 3x phone, 640 on a 2x), and the other photographs of the piece and
+        More from this house wait for the first (snippets/plate, later). Laptops are as before.
+      endcomment
+      assign gal_sizes = '(max-width: 749px) 67vw, (max-width: 860px) 100vw, 58vw'
     -%}
     <div class="frames gal" data-gal data-n="{{ n_slides }}" role="region" aria-roledescription="carousel"
          aria-label="{{ 'products.zoom.label' | t: title: p.title | escape_once }}">
@@ -70,10 +77,11 @@
         {%- for img in p.images -%}
           {%- if forloop.index == 1 -%}{%- assign b = status -%}{%- else -%}{%- assign b = '' -%}{%- endif -%}
           {%- assign frame_alt = img.alt | default: p.title -%}
+          {%- assign frame_later = true -%}{%- if forloop.first -%}{%- assign frame_later = false -%}{%- endif -%}
           <div class="gal-slide" data-gal-slide{% if forloop.first %} id="piece-photo"{% endif %}>
             <a class="frame" href="{{ img | image_url: width: 2400 }}" data-zoom
                aria-label="{{ 'products.frames.label' | t: index: forloop.index, total: p.images.size }}">
-              {%- render 'plate', image: img, alt: frame_alt, badge: b, first: forloop.first, fill: true, ratio: 1, sizes: gal_sizes -%}
+              {%- render 'plate', image: img, alt: frame_alt, badge: b, first: forloop.first, later: frame_later, fill: true, ratio: 1, sizes: gal_sizes -%}
             </a>
           </div>
           {%- if forloop.index == 1 and spin.size > 1 -%}<div class="gal-slide" data-gal-slide>{{ spin_html }}</div>{%- endif -%}

@@ -26,7 +26,7 @@
           {%- if pass == 1 and qs == 'presale' -%}{%- continue -%}{%- endif -%}
           {%- if pass == 2 and qs != 'presale' -%}{%- continue -%}{%- endif -%}
           {%- assign shown = shown | plus: 1 -%}
-          {%- render 'product-card', card_product: q, tone: 'grey' -%}
+          {%- render 'product-card', card_product: q, tone: 'grey', later: true -%}
         {%- endfor -%}
       {%- endfor -%}
     {%- endif -%}
