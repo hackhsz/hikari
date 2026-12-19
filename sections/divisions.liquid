@@ -204,18 +204,29 @@
        its foot. Phones: one swipe, one stop on or back, wherever the finger let go. Laptops (owner, 2026-11-25:
        "very clunky"; measured: the browser's own snap let the page stop where the wheel left it, then threw it
        the rest of the way to the next part in about a tenth of a second): one turn of the wheel or one swipe of
-       the trackpad glides to the next part, and the coasting of that same swipe is taken in, not fought. */
+       the trackpad glides to the next part, and the coasting of that same swipe is taken in, not fought.
+       The end of the page (owner, 2026-12-19: "a bit laggy when we scroll, especially to the bottom"; measured:
+       frames were smooth, but each turn of the wheel took 0.8 to 1 s to settle, a turn during a glide was taken in,
+       and the story, Sold, sign-up and footer were five stops of their own): the glide takes you to where the end
+       of the page starts (the first part after the last division); from there down the page scrolls as usual, on
+       a laptop and a phone, and the glides are a little quicker (about 0.45 to 0.7 s). */
     function glide(touchy) {
-      var x0 = 0, y0 = 0, s0 = 0, mode = 0, track = [], anim = 0, goal = 0, cue = document.querySelector('.film-cue'), lo = 0, hi = 0;
+      var x0 = 0, y0 = 0, s0 = 0, fz = Infinity, mode = 0, track = [], anim = 0, goal = 0, cue = document.querySelector('.film-cue'), lo = 0, hi = 0;
       root.classList.add('is-glide');
+      /* where the end of the page starts: from here down it scrolls as usual */
+      function free() {
+        var t = tail[0];
+        return t ? Math.round(t.getBoundingClientRect().top + scrollY - p) : Infinity;
+      }
       function stops() {
         var vh = innerHeight, room = vh - p, y = scrollY, max = root.scrollHeight - vh, out = [0];
-        pages.concat(tail).forEach(function (el) {
+        pages.concat(tail.slice(0, 1)).forEach(function (el) {
           var r = el.getBoundingClientRect(), top = r.top + y, h = r.height;
           if (!h) return;
           if (el.classList.contains('division--words')) { top += p; h -= p; }
           var a = top - p, b = top + h - vh;
           out.push(a);
+          if (el === tail[0]) return;
           if (b > a + 2) { var n = Math.ceil((b - a) / (room * 0.9)); for (var i = 1; i <= n; i++) out.push(a + (b - a) * i / n); }
         });
         out = out.map(function (s) { return Math.round(Math.max(0, Math.min(max, s))); }).sort(function (a, b) { return a - b; });
@@ -228,7 +239,7 @@
         var a = scrollY, d = y - a;
         goal = y;
         if (Math.abs(d) < 1) return;
-        var dur = Math.max(520, Math.min(900, 440 + Math.abs(d) * 0.5)), c = v && v * d > 0 ? Math.min(3, v * dur / d) : (kick || 0), t0 = 0;
+        var dur = Math.max(440, Math.min(700, 380 + Math.abs(d) * 0.35)), c = v && v * d > 0 ? Math.min(3, v * dur / d) : (kick || 0), t0 = 0;
         function step(now) {
           if (!t0) t0 = now;
           var k = Math.min(1, (now - t0) / dur);
@@ -264,6 +275,9 @@
         addEventListener('wheel', function (e) {
           if (e.ctrlKey || !e.deltaY || Math.abs(e.deltaX) > Math.abs(e.deltaY) || own(e.target)) return;
           var dy = e.deltaMode === 1 ? e.deltaY * 16 : e.deltaMode === 2 ? e.deltaY * innerHeight : e.deltaY, mag = Math.abs(dy);
+          /* the end of the page scrolls as usual: going down from where it starts, or anywhere inside it */
+          var f = free();
+          if (!anim && scrollY >= f - 2 && (dy > 0 || scrollY > f + 4)) { armed = true; acc = 0; last = e.timeStamp; return; }
           if (e.timeStamp - last > 160) { armed = true; peak = 0; acc = 0; }
           else if (!anim && mag > Math.max(24, peak * 1.8)) { armed = true; acc = 0; }
           last = e.timeStamp; peak = armed ? mag : Math.max(peak * 0.9, mag);
@@ -282,6 +296,8 @@
           if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT|BUTTON|A|SUMMARY)$/.test(t.tagName))) return;
           var dir = k === 'PageDown' || k === 'ArrowDown' || (k === ' ' && !e.shiftKey) ? 1 : k === 'PageUp' || k === 'ArrowUp' || (k === ' ' && e.shiftKey) ? -1 : 0;
           if (!dir) return;
+          var f = free();
+          if (!anim && scrollY >= f - 2 && (dir > 0 || scrollY > f + 4)) return;
           e.preventDefault();
           step(dir);
         });
@@ -291,6 +307,9 @@
       }
       addEventListener('touchstart', function (e) {
         mode = e.touches.length === 1 && ours(e.target) ? 0 : 2;
+        /* the end of the page scrolls as usual (a swipe up from exactly its start still glides back) */
+        fz = free();
+        if (!mode && !anim && scrollY > fz + 4) mode = 2;
         if (mode) return;
         cancelAnimationFrame(anim); anim = 0;
         x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; s0 = scrollY; track = [[e.timeStamp, y0]];
@@ -308,6 +327,7 @@
           /* a tap stays a tap; pulling down at the very top is the browser's own (refresh) */
           if (Math.abs(dy) < 6 && Math.abs(t.clientX - x0) < 6) return;
           if (s0 <= 0 && dy > 0) { mode = 2; return; }
+          if (s0 >= fz - 2 && dy < 0) { mode = 2; return; }
           mode = 1;
         }
         if (e.cancelable) e.preventDefault();
