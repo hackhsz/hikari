@@ -1447,7 +1447,7 @@ markets:
     about $649 on the Chanel costume page. Net per £180 cannot be computed because fees are unpublished. With commission
     somewhere in 5–50% plus about 3% processing plus a subscription, it only works if the jewellery plan quote is
     low. Get the plan sheet before committing.
-  checked: 2026-11-16
+  checked: 2026-12-21
   sources: ['https://support.1stdibs.com/hc/en-us/articles/17416136155291-What-Is-the-Monthly-Fee-for-1stDibs', 'https://support.1stdibs.com/hc/en-us/articles/17416185631387-What-Percentage-Does-1stDibs-Take-from-a-Sale', 'https://www.1stdibs.com/answers/how-do-you-become-a-dealer-on-1stdibs', 'https://www.1stdibs.com/about/vetted-sellers/', 'https://www.sec.gov/Archives/edgar/data/1600641/000160064126000007/dibs-20251231.htm', 'https://www.1stdibs.com/buy/vintage-chanel-costume-jewelry/']
   decision: new
   our_notes: null
@@ -1509,7 +1509,7 @@ markets:
     On £180, fees are about £20.12 (6.5% + 4% + £0.20 + 0.48% + listing), leaving about £159.88 payout and about
     £64 contribution, before VAT on fees. At £202.50 the payout is about £180, roughly own-site parity, unless Offsite
     Ads fires.
-  checked: 2026-11-16
+  checked: 2026-12-21
   sources: ['https://help.etsy.com/hc/en-gb/articles/115014483627-What-are-the-Fees-and-Taxes-for-Selling-on-Etsy', 'https://web.archive.org/web/20260628111944/https://www.etsy.com/uk/legal/fees/', 'https://help.etsy.com/hc/en-gb/articles/115015628847-What-are-Payment-Processing-Fees-for-Selling-on-Etsy', 'https://help.etsy.com/hc/en-us/articles/1500011073202-What-is-a-Regulatory-Operating-Fee', 'https://www.etsy.com/legal/policy/vintage-items-on-etsy/242665563649']
   decision: new
   our_notes: null
@@ -1527,16 +1527,15 @@ markets:
   apply: {status: open, deadline: null, opens: null}
   window: null
   fee_gbp: 0.3
-  cost: 'Business seller, Jewellery & Watches (#281): 14.9% final value fee on the total sale (item plus postage) up to £1,000, plus £0.40 per order over £10, plus 0.35% regulatory operating fee. International fee 1.05% (eurozone) or 1.8% (US/CA). Without a shop, extra fixed-price listings cost 30p; the Basic shop is £27/month. Page last updated 5 Nov 2026.'
+  cost: 'Business seller, Jewellery & Watches (#281): 14.9% final value fee on the total sale (item plus postage) up to £1,000 and 4% above, plus £0.40 per order over £10, plus 0.35% regulatory operating fee. No international fee when using eBay International Shipping; otherwise 1.05% (eurozone/Northern Europe), 1.8% (US/CA) or 2.0% (elsewhere). Without a shop, extra fixed-price listings cost 30p; the Basic shop is £27/month. Seller currency conversion charge 2.75%. Page last updated 1 Dec 2026.'
   commission_pct: 14.9
   requires: [Open sign-up; register as a business account (trading seller)]
-  watch_out: Discount and auction framing. Final value fee is charged on postage too. eBay's 0% fees for UK private
-    sellers do NOT apply to a trading business. Currency conversion charge rises to 2.75% on 1 Dec 2026.
+  watch_out: Discount and auction framing. Final value fee is charged on postage too. eBay's 0% fees for UK private sellers do NOT apply to a trading business. The seller currency conversion charge is now 2.75%.
   fit: 3
   why: Plausible place to clear 90-day stock, with a big UK audience for signed costume jewellery, but no brand
     value. On £180, fees are about £27.85 (14.9% + 0.35% + £0.40), leaving about £152.15 payout and about £56 contribution.
     At £202.50 the payout is about £171.
-  checked: 2026-11-16
+  checked: 2026-12-21
   sources: ['https://www.ebay.co.uk/help/selling/fees-credits-invoices/fees-business-sellers-activated-managed-payments?id=4809',
     'https://community.ebay.co.uk/t5/Announcements/Final-value-fee-increases-for-business-sellers-in-the-Jewellery/ba-p/7545376/',
     'https://www.ebay.co.uk/sellercentre/news/2026-january/rate-card-change']
@@ -1569,7 +1568,7 @@ markets:
   why: 'Zero seller commission makes it the best payout per sale for clearing stale stock: £180 sale leaves £180
     payout (about £84 contribution). Achievable prices for £100–300 designer costume pieces are likely lower, and
     the context dilutes the brand. Use only for 90-day clearance.'
-  checked: 2026-11-16
+  checked: 2026-12-21
   sources: ['https://www.vinted.co.uk/pro-guide', 'https://www.vinted.co.uk/help/1460', 'https://www.vinted.co.uk/pricelist']
   decision: new
   our_notes: null
@@ -2003,7 +2002,7 @@ markets:
   organiser: Flea London
   url: https://flealondon.com/
   apply_url: https://form.jotform.com/FleaLondon/flea-hackney-bridge-date-request
-  dates: Every weekend, Sat and Sun 11:00-17:00. On 7 Dec 2026 the booking form offers Christmas weekends 12-13 and 19-20 Dec 2026 (£55 a day), then 9-10, 16-17, 23-24 and 30-31 Jan 2027 (£45 a day); the passed 28-29 Nov and 5-6 Dec dates are still on it. No February 2027 dates on the form yet.
+  dates: Every weekend, Sat and Sun 11:00-17:00. On 21 Dec 2026 the booking form offers every weekend from 9-10 Jan to 27-28 Mar 2027, including Valentine's weekend (13-14 Feb) and Mother's Day weekend (6-7 Mar); dates from 7 Feb onward carry no price label (headline rate £45 a day / £85 a weekend). The passed Christmas weekends (12-13, 19-20 Dec) are still on the form.
   next_date: null
   apply: {status: rolling, deadline: null, opens: null}
   window: Request dates on the Jotform trader booking form; bookings are confirmed only once approved and paid (approval email includes a payment link). No deadline stated.
@@ -2014,7 +2013,7 @@ markets:
   watch_out: Requires £5M public liability cover, higher than the £1M most fairs ask for. East London weekend crowd mixing vintage homewares, clothing and jewellery with makers, records and food. Cancellation terms not stated on the form.
   fit: 3
   why: 'Organiser site now loads: vintage goods are a named trader category, jewellery is part of the described mix, and about 1 sale covers the £45 day pitch, with Christmas weekends still bookable. Kept at 3 because the casual Hackney Wick weekend crowd likely pays less than £100-300.'
-  checked: 2026-12-07
+  checked: 2026-12-21
   sources: ['https://flealondon.com/', 'https://form.jotform.com/FleaLondon/flea-hackney-bridge-date-request', 'https://ma.to/event/flea-london-market-18-jul-2026', 'https://bermondseystreet.london/last-flea-vintage-market-weekend-4-5-april/']
   decision: shortlist
   our_notes: null
@@ -2297,7 +2296,7 @@ markets:
   watch_out: Eventaly now bills it as "Craft & Flea's Makers Market at Corner Corner" and says nothing on whether vintage jewellery resellers are accepted; jewellery is usually a crowded quota category. 14 Feb falls the day after Playing Outside's Valentine's Market at the same venue (Sat 13 Feb) and the same weekend as Hackney Flea (Sat 13 Feb). Prices sit behind the Eventaly login.
   fit: 3
   why: A London edition of the Craft & Flea format already tracked at fit 3 in Manchester and Glasgow, with no travel, and its next date is Valentine's Day itself (Sun 14 Feb 2027), a gifting peak. Curated, Instagram-literate crowd, but a makers-led craft-and-flea audience with lower price expectations, and resale sits at the edge of who they recruit. The fee is null because London prices sit behind the Eventaly login.
-  checked: 2026-12-14
+  checked: 2026-12-21
   sources: ['https://eventaly.com/event/london-canada-waters-craft-flea/', 'https://eventaly.com/organiser/craft-flea/']
   decision: new
   our_notes: null
@@ -2371,7 +2370,7 @@ markets:
     break-even is about 1 piece (weekdays £20-£50). Camden is on the owner''s young-crowd list, but its tourist,
     bargain-leaning audience and fake-designer reputation are a weak frame for £85-£300 logo pieces. A cheap test,
     not a credential.'
-  checked: 2026-11-23
+  checked: 2026-12-21
   sources: ['https://camdenmarket.com/join-camden', 'https://camdenmarket.typeform.com/to/rh0o2z', 'https://wp-media.camdenmarket.com/wp-content/uploads/2024/05/15171555/CM_TI_New-Traders-The-Essentials-v2024-1.pdf',
     'https://www.camdenmarket.com/journal/partner-with-camden-market']
   decision: shortlist
@@ -2390,13 +2389,13 @@ markets:
   apply: {status: open, deadline: null, opens: null}
   window: Book each event on the trader booking form (now titled "Wapping Power Station New Trader Booking"). Go East reviews applications for curation, then sends availability and payment details. Saturday pitches are sold only as part of a full weekend, Sunday-only bookings are allowed, and full-weekend bookings get priority. The form warns of 'High Demand — Limited Spaces'. On 14 Dec 2026 only 10-11 Apr 2027 can be selected.
   fee_gbp: 92
-  cost: Single pitch (8ft x 8ft) £92 per day; double (16ft x 8ft) £147 per day (up from £70 / £140 on 7 Dec 2026); table hire £5 per table per day (was £10); optional gazebo hire £15 per day (3m x 3m) or £30 per day (larger size; the form labels it 6x3, its text says 6m x 6m). A full weekend on a single pitch is £184 plus tables.
+  cost: Single pitch (8ft x 8ft) £92 per day; double (16ft x 8ft) £147 per day (up from £70 / £140 on 7 Dec 2026); table hire £5 per table per day (was £10); optional gazebo hire £15 per day (3m x 3m) or £30 per day (6m x 3m). A full weekend on a single pitch is £184 plus tables.
   commission_pct: null
   requires: ['Booking form: full name, business address for invoicing, email, Instagram, phone', Category (the options include 'Vintage Jewellery' and 'Vintage Accessories'), 'Dates (10-11 Apr 2027 only), full weekend or Sunday only, pitch size, indoor or courtyard preference, Friday set-up, power, tables, gazebo hire', Pay in full or a 25% deposit after approval; deposits are non-refundable and non-transferable, 'Agreement that all items sold are authentic, plus Go East''s Safe Space For All policy and payment terms', Public liability insurance (Go East's general new-trader form asks whether you hold it)]
   watch_out: For 5-6 Dec 2026 Go East offered courtyard spaces only (reply of 16 Nov 2026) and asked for photos of the stock; indoor space is 'allocated based on curation, availability and the overall balance of the market', so expect the same question for April. The February 2027 edition has disappeared from the form, so there is no Valentine's-window Wapping date. Pitch prices rose by about a third between 7 and 14 Dec. Deposits are non-refundable.
   fit: 4
   why: 'A young, destination vintage crowd in a standout venue. Go East calls it ''a curated vintage market only'', featured by Time Out and Secret London, with visitors ''who come specifically to shop''. ''Vintage Jewellery'' is a named category, and you book day or weekend pitches with no long commitment. At £92 a day, break-even is about 1.1 pieces (2 pieces a day to clear it). One weakness: the flea framing and likely lower price frame. Next bookable edition is 10-11 Apr 2027; the 6-7 Feb date is gone.'
-  checked: 2026-12-14
+  checked: 2026-12-21
   sources: ['https://linktr.ee/go.east.vintage', 'https://docs.google.com/forms/d/e/1FAIpQLSc5JyQylnqcezNVYiee_AFA_HnfacY4grdQVHQZ2ucZSKbLnQ/viewform',
     'https://ma.to/venue/go.east.vintage', 'https://www.eventbrite.co.uk/e/go-east-vintage-festive-weekender-at-wapping-power-station-tickets-2002378564188']
   decision: applied
@@ -2463,7 +2462,7 @@ markets:
     on Go East's wanted list, Sunday-only days keep it to one day, and a dated run through March 2027 allows a repeat
     test. At £65 a day, break-even is under 1 piece. Kept at 3 because the flea and bric-a-brac mix likely pays
     less than £85-£300.
-  checked: 2026-12-07
+  checked: 2026-12-21
   sources: ['https://linktr.ee/go.east.vintage', 'https://docs.google.com/forms/d/e/1FAIpQLScas-0VpnPtanXIZuG_cPrk5D7O4UwJICnRIQNuJvay85o4ag/viewform',
     'https://ma.to/venue/go.east.vintage', 'https://www.eventbrite.co.uk/o/go-east-vintage-39447572513']
   decision: shortlist
@@ -2498,7 +2497,7 @@ markets:
   why: Hackney Wick is squarely the young East London crowd the owner wants, and a £45-£55 one-day tabletop is the
     lightest-weight test found this run (break-even under 1 piece). Vintage is one of the two trader streams. Kept
     at 3 because it is new, maker-mixed and unproven.
-  checked: 2026-12-07
+  checked: 2026-12-21
   sources: ['https://linktr.ee/go.east.vintage', 'https://docs.google.com/forms/d/e/1FAIpQLSeOHexhaV6mSTbV1aB8OFc-V8ETxmxrXJKNIQuPgw_Sl_vshQ/viewform',
     'https://ma.to/venue/go.east.vintage']
   decision: shortlist
@@ -2558,7 +2557,7 @@ markets:
   watch_out: Truman Markets said on 11 Nov 2026 that the November flea was at capacity, especially for jewellery traders, and invited us to apply for February via the form. Single-day bookings may not be accommodated. No fee is stated, so the cost is unknown until Truman replies. 20-21 Feb falls the weekend after Valentine's Day.
   fit: 3
   why: A weekend vintage event by the same team as Brick Lane Vintage Market, on the Spitalfields/Brick Lane strip the owner wants, and the organiser lists 'vintage trinkets, clothes and jewellery'. That makes it the day-stall alternative to the full, 7-day vintage market. The February 2027 form is now open; the fee is still unpublished (null).
-  checked: 2026-12-14
+  checked: 2026-12-21
   sources: ['https://docs.google.com/forms/d/e/1FAIpQLSd5xQti80hN3LZmuz8xntGkwm615344LyUbn7ygITk3oZuxuw/viewform', 'https://www.eventbrite.co.uk/e/brick-lane-flea-market-tickets-2000439988857', 'https://www.eventbrite.co.uk/o/31510426709', 'https://www.trumanbrewery.com/web/upcoming-events.pl']
   decision: applied
   our_notes: November full (11 Nov reply). Apply for February via the form in apply_url.
@@ -2634,7 +2633,7 @@ markets:
   organiser: So Last Century (since 2015; also runs Catford, Dulwich, Beckenham and Deptford events)
   url: https://www.solastcenturyfair.co.uk/traders
   apply_url: null
-  dates: 'Next: Sun 7 Mar 2027 (Mother''s Day UK), still marked "bookings opening soon" on 14 Dec 2026 (it was "Not yet open for bookings" on 30 Nov). Last held Sun 29 Nov 2026, 10:30am-4pm (it was "sold out - waiting list only"). No later Goldsmiths date is listed; the Traders page runs to Dec 2027 (Beckenham, Dulwich and Catford dates).'
+  dates: 'Next: Sun 7 Mar 2027 (Mother''s Day UK), still marked "bookings opening soon" on 21 Dec 2026 (unchanged since 7 Dec). Last held Sun 29 Nov 2026, 10:30am-4pm (it was "sold out - waiting list only"). No later Goldsmiths date is listed; the Traders page runs to Dec 2027 (Beckenham, Dulwich and Catford dates).'
   next_date: 2027-03-07
   apply: {status: opens-later, deadline: null, opens: null}
   window: Email applications. Each date shows its availability on the Traders page. Since 7 Dec 2026 the 7 Mar 2027 Goldsmiths fair has shown "bookings opening soon" (unchanged on 14 Dec), the only 2027 date not marked "Not yet open for bookings". Re-check weekly for it to open.
@@ -2652,7 +2651,7 @@ markets:
   why: A one-day indoor fair with 50+ hand-picked vintage traders in a university Great Hall, giving a young South
     London and student crowd. The 7 Mar 2027 edition falls on Mother's Day itself, the jewellery-gifting peak. The
     weaknesses are the probably lower price frame and the 25-year age rule. The stand fee is not published (null).
-  checked: 2026-12-14
+  checked: 2026-12-21
   sources: ['https://www.solastcenturyfair.co.uk/traders', 'https://www.solastcenturyfair.co.uk/next-events', 'https://www.ianvisits.co.uk/calendar/?p=435526',
     'https://www.gold.ac.uk/calendar/?id=16267']
   decision: applied
@@ -2900,12 +2899,10 @@ markets:
   organiser: Hackney Flea Market Ltd, with the DIY Art Market team
   url: https://www.eventbrite.co.uk/e/thriftmas-market-tickets-1992335582359
   apply_url: https://hackneyfleamarket.com/
-  dates: Sat 19 and Sun 20 Dec 2026. The Eventbrite listing says 10am-5pm; diyartmarket.com says 11am-5pm. Free
-    entry.
-  next_date: 2026-12-19
-  apply: {status: open, deadline: null, opens: null}
-  window: First edition. Organiser runs dated one-off markets; trader calls are on hackneyfleamarket.com and Instagram
-    @hackneyfleamarket
+  dates: 'Held Sat 19 and Sun 20 Dec 2026 (Eventbrite: "Sales ended"). Free entry. On 21 Dec 2026 the organiser''s Eventbrite page lists no further Thriftmas edition.'
+  next_date: null
+  apply: {status: closed, deadline: null, opens: null}
+  window: First edition was Dec 2026. Watch the Hackney Flea Market Eventbrite organiser page from autumn 2027 for a Christmas 2027 edition; trader calls go out on hackneyfleamarket.com and Instagram @hackneyfleamarket.
   fee_gbp: null
   cost: Not published. hackneyfleamarket.com blocks automated fetches, so the pitch fee could not be read.
   commission_pct: null
@@ -2919,7 +2916,7 @@ markets:
   why: Indoor, last full weekend before Christmas, in Stoke Newington's young, style-conscious crowd. Over 60 traders,
     'from vintage sellers and emerging designers to jewellers and ceramic artists', so resellers and jewellery are
     both in the mix. Held at 3 rather than 4 because of the thrift/affordability framing and an unknown fee.
-  checked: 2026-12-14
+  checked: 2026-12-21
   sources: ['https://www.eventbrite.co.uk/e/thriftmas-market-tickets-1992335582359', 'https://www.diyartmarket.com/',
     'https://www.eventbrite.co.uk/o/hackney-flea-maket-4527233341']
   decision: applied
@@ -2933,8 +2930,8 @@ markets:
   organiser: So Last Century
   url: https://www.solastcenturyfair.co.uk/traders
   apply_url: https://www.solastcenturyfair.co.uk/traders
-  dates: Sat 19 Dec 2026 (times not published)
-  next_date: 2026-12-19
+  dates: Held Sat 19 Dec 2026 (sold out, waiting list only). No 2027 Creekside date on the Traders page on 21 Dec 2026.
+  next_date: null
   apply: {status: closed, deadline: null, opens: null}
   window: Appears to be a new Christmas edition; sold out (waiting list only)
   fee_gbp: null
@@ -2950,7 +2947,7 @@ markets:
   why: Deptford Creekside draws a young creative crowd, but this is a flea-format one-day market with no published
     details, and it is full. Record it so it isn't rediscovered; worth a waiting-list line in the same So Last Century
     email.
-  checked: 2026-11-10
+  checked: 2026-12-21
   sources: ['https://www.solastcenturyfair.co.uk/traders', 'https://www.solastcenturyfair.co.uk/next-events']
   decision: applied
   our_notes: Asked for the 19 Dec waiting list, 15 Nov 2026 (reply in the So Last Century thread).
@@ -2963,7 +2960,7 @@ markets:
   organiser: Hackney Flea Market Ltd
   url: https://www.eventbrite.co.uk/e/hackney-flea-market-tickets-1718407907309
   apply_url: https://hackneyfleamarket.com/
-  dates: Monthly, on Saturdays. The organiser's Eventbrite page lists Sat 9 Jan, Sat 13 Feb (Valentine's weekend) and Sat 3 Apr 2027; no March 2027 date. Last held Sat 28 Nov 2026.
+  dates: 'Monthly-ish weekends. The organiser''s Eventbrite listings now run Sat 10am to Sun 5pm: Sat-Sun 9-10 Jan, 13-14 Feb (Valentine''s weekend) and 3-4 Apr 2027; no March 2027 date. Last held Sat 28 Nov 2026.'
   next_date: 2027-01-09
   apply: {status: unknown, deadline: null, opens: null}
   window: Monthly; trader route via hackneyfleamarket.com (blocked to automated fetches)
@@ -2979,7 +2976,7 @@ markets:
   why: Indoor and in a young Stoke Newington crowd, with 40 'handpicked vintage traders', so resellers are the norm.
     But it is a salvage-flea price frame, and the fee and application route can't be verified. A sibling of Thriftmas
     (fit 3); ask about both at once.
-  checked: 2026-11-30
+  checked: 2026-12-21
   sources: ['https://www.eventbrite.co.uk/e/hackney-flea-market-tickets-1718407907309', 'https://www.eventbrite.co.uk/o/hackney-flea-maket-4527233341']
   decision: new
   our_notes: null
@@ -3052,11 +3049,10 @@ markets:
   organiser: Pop Up Stalls (for Wembley Park)
   url: https://wembleypark.com/wembley-park-market/
   apply_url: https://form.jotform.com/263075080491355
-  dates: 'Remaining: Sat 19, Sun 20, Mon 21, Tue 22 and Wed 23 Dec 2026 (the season ends Wed 23 Dec). All earlier dates (21 Nov - 13 Dec) have passed. The Jotform still lists all 13 dates and says "Minimum booking is FOUR trading days", so only the last five remain bookable in practice. After 23 Dec set next_date null and apply closed.'
-  next_date: 2026-12-19
-  apply: {status: open, deadline: null, opens: null}
-  window: 'Wembley Park''s market FAQ: ''traders are welcome to apply ... email hello@popupstalls.co.uk''. Covers
-    the year-round market; nothing festive-specific.'
+  dates: Festive season 21 Nov - 23 Dec 2026; only Mon 21, Tue 22 and Wed 23 Dec remain on 21 Dec 2026. The Jotform (now titled "Clone of Wembley Festive Market 2026") still lists all 13 dates and "Minimum booking is FOUR trading days", so no bookable combination is left. No 2027 festive market announced.
+  next_date: null
+  apply: {status: closed, deadline: null, opens: null}
+  window: Seasonal (late Nov - 23 Dec). The 2026 application ran on a Jotform via Pop Up Stalls / Market Quarter; for 2027, ask hello@popupstalls.co.uk (Wembley Park's market FAQ contact) from late summer 2027.
   fee_gbp: 200
   cost: £100 per day for a full 7ft dressed, covered Christmas show stall with LED lighting; minimum booking 2 days (so £200 minimum).
   commission_pct: null
@@ -3064,7 +3060,7 @@ markets:
   watch_out: 'Popup London (Katie) replied on 15 Nov 2026 inviting an application (2-day minimum at £100/day). But the Jotform, checked 23 Nov, now says the minimum is FOUR trading days, names the organiser as "Market Quarter", and adds cheaper pitch types: shared table £65, half-corner £75 and corner £125 a day. Confirm the minimum with Katie before applying. Still needs a £5m public liability certificate.'
   fit: 4
   why: 'Raised from 2 to 4 on 16 Nov 2026: the organiser invited us, and the stall is covered and LED-lit, which suits small jewellery. Wembley Park footfall is broad rather than a young vintage crowd.'
-  checked: 2026-12-14
+  checked: 2026-12-21
   sources: ['https://wembleypark.com/wembley-park-market/', 'https://form.jotform.com/263075080491355', 'https://openartspaces.substack.com/p/join-wembley-christmas-market']
   decision: applied
   our_notes: Enquiry 15 Nov; Katie replied the same day inviting an application via the Jotform (needs a £5m PLI certificate).
@@ -3105,11 +3101,10 @@ markets:
   organiser: Go East Vintage (@go.east.vintage; goeast.uk), with Rope Walk / Maltby Street
   url: https://linktr.ee/go.east.vintage
   apply_url: https://docs.google.com/forms/d/e/1FAIpQLSfAau1CmnYXZ14a8CKpiHZmcziWbEK9OkEb1aSIODEfQSbh_g/viewform
-  dates: Fri 18 Dec 2026 is the only date left (the form's description and date question list only "Friday 18 December 2026" on 14 Dec); trading 5:30-9pm, set-up from 3pm (ready by 5:15pm). 27 Nov, 4 Dec and 11 Dec have passed. Limited spaces still shown as 2 single gazebo pitches and 6 tabletops.
-  next_date: 2026-12-18
-  apply: {status: open, deadline: null, opens: null}
-  window: One-off festive series. Booking form is live on the Go East linktree; submitting it is a booking request,
-    subject to availability and organiser confirmation.
+  dates: Festive Fridays 27 Nov, 4, 11 and 18 Dec 2026 (5:30-9pm), all passed. On 21 Dec 2026 the booking form says "Rope Walk Festive Fridays 2026 has ended. There are no current dates available on this booking form" and points to goeast.uk. No 2027 Rope Walk dates.
+  next_date: null
+  apply: {status: closed, deadline: null, opens: null}
+  window: One-off festive series (Nov-Dec 2026). The form is still on Go East's linktree but closed; watch it from autumn 2027 for a repeat.
   fee_gbp: 10
   cost: 'No fixed pitch fee: 12.5% of gross sales (card payments only; report takings at close and Go East invoices).
     Table hire £10 per day (optional: "0 X TABLE" is allowed). Limited spaces when checked: 2 single gazebo pitches
@@ -3128,11 +3123,11 @@ markets:
     the gifts it wants. Commission-only pricing means almost no downside, it runs one evening at a time, and it
     draws Maltby Street's young Bermondsey crowd. Held at 3, not 4, because it is outdoors at night in December
     and the crowd is food-and-gifts rather than designer vintage.
-  checked: 2026-12-14
+  checked: 2026-12-21
   sources: ['https://linktr.ee/go.east.vintage', 'https://docs.google.com/forms/d/e/1FAIpQLSfAau1CmnYXZ14a8CKpiHZmcziWbEK9OkEb1aSIODEfQSbh_g/viewform',
     'https://www.eventbrite.co.uk/e/go-east-at-ropewalk-festive-fridays-tickets-2004504274244', 'https://thenudge.com/london-christmas-markets/']
   decision: accepted
-  our_notes: 'Fri 11 Dec approved 10 Dec; £10 table hire paid. ACTION: no reply to the end-of-day sales-report email for 11 Dec (booking code in its subject) as of 14 Dec. Go East needs "Gross sales GBP: x" and "Final sales: YES" (or 0.00), then invoices 12.5%. Fri 18 Dec not yet approved by email.'
+  our_notes: 'Fri 11 Dec approved 10 Dec; £10 table hire paid; traded. Fri 18 Dec approved 17 Dec. ACTION (21 Dec): the £10 table hire for 18 Dec is unpaid (Go East reminder 20 Dec, reference in that email), and neither end-of-day sales-report email (11 Dec, 18 Dec; booking codes in their subjects) has a reply. Go East needs "Gross sales GBP: x" and "Final sales: YES" (or 0.00) for each night, then invoices 12.5%.'
 
 - id: museum-of-the-home-winter-market
   name: Museum of the Home — Winter Market
@@ -3280,7 +3275,7 @@ markets:
     as "busy, lively, young, diverse". Resellers are the whole point. Held at 2 because the frame is home decor
     and preloved bargains, and the fee is unverified. Ask in the existing Hackney Flea / Thriftmas email thread
     rather than starting a new one.
-  checked: 2026-11-16
+  checked: 2026-12-21
   sources: ['https://www.eventbrite.co.uk/e/the-giant-london-flea-market-tickets-2002796056920', 'https://www.eventbrite.co.uk/e/the-giant-london-flea--tickets-2002795436063',
     'https://www.eventbrite.co.uk/o/hackney-flea-maket-4527233341']
   decision: new
@@ -3294,8 +3289,7 @@ markets:
   organiser: Hackney Flea Market Ltd
   url: https://www.eventbrite.co.uk/e/the-big-south-london-flea-tickets-1984116401568
   apply_url: https://hackneyfleamarket.com/
-  dates: Sat 16 Jan 2027, 10am-5pm, £2 entry. Peckham Salvage Yard (salvage and homeware) follows at the same venue
-    on Sun 17 Jan 2027.
+  dates: Sat 16 Jan 2027 and Sat 10 Apr 2027, 10am-5pm, £2 entry (both on the organiser's Eventbrite page, 21 Dec 2026). Peckham Salvage Yard follows at the same venue on Sun 17 Jan and Sun 11 Apr 2027.
   next_date: 2027-01-16
   apply: {status: unknown, deadline: null, opens: null}
   window: Dated one-off; trader route via hackneyfleamarket.com (blocked to automated fetches) or the organiser
@@ -3312,7 +3306,7 @@ markets:
   why: An indoor January Saturday in Peckham, with a young South London crowd and resellers as standard. But it
     is a salvage-and-bargain flea, and the fee and mix can't be verified. Worth one line in the same Hackney Flea
     email.
-  checked: 2026-11-16
+  checked: 2026-12-21
   sources: ['https://www.eventbrite.co.uk/e/the-big-south-london-flea-tickets-1984116401568', 'https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-1984116759639',
     'https://www.eventbrite.co.uk/o/hackney-flea-maket-4527233341']
   decision: new
@@ -3326,8 +3320,7 @@ markets:
   organiser: Hackney Flea Market Ltd (first run in June 2021 with Truman's Social Club)
   url: https://www.eventbrite.co.uk/o/hackney-flea-maket-4527233341
   apply_url: https://hackneyfleamarket.com/
-  dates: '"Select Sundays", 11am-5pm. The last listed date was Sun 8 Nov 2026, on fleamapket.com, a listing site.
-    No further dates were on the organiser''s Eventbrite page on 16 Nov 2026.'
+  dates: '"Select Sundays", 11am-5pm. The last listed date was Sun 8 Nov 2026, on fleamapket.com, a listing site. No Walthamstow date on the organiser''s Eventbrite page on 21 Dec 2026 (it lists Hackney Flea, Giant London Flea, Big South London Flea, Peckham Salvage Yard, DIY Art Market and a new Under The Flyover Flea).'
   next_date: null
   apply: {status: unknown, deadline: null, opens: null}
   window: Irregular Sundays; dates appear on the organiser's Eventbrite page
@@ -3341,7 +3334,7 @@ markets:
   why: Walthamstow vintage flea with about 60 vendors, from the same organiser as Thriftmas. Resellers are normal,
     but it is a flea and bric-a-brac frame with no date to aim for. Kept so the next run doesn't rediscover it from
     Walthamstow searches.
-  checked: 2026-11-16
+  checked: 2026-12-21
   sources: ['https://www.fleamapket.com/event/walthamstow-flea-market/2026-11-08/', 'https://www.eventbrite.co.uk/o/hackney-flea-maket-4527233341']
   decision: new
   our_notes: null
@@ -3354,10 +3347,8 @@ markets:
   organiser: DIY Art Market (listed under Hackney Flea Market Ltd)
   url: https://www.eventbrite.co.uk/e/diy-art-market-valentines-edition-tickets-1997326648773
   apply_url: https://docs.google.com/forms/d/e/1FAIpQLSevqNkPC3PcdrhJ6ibD-1bt-KEHrpdmv3DNCmC_T58OGOtrwA/viewform
-  dates: DIY Christmas Art Market, Sat 12 Dec 2026 (from 11am, Copeland Park); Christmas Independent Ceramics Market,
-    Sun 13 Dec 2026 (from 11am, Copeland Park); DIY Art Market Valentines Edition, Sat 13 Feb 2027, 11am-5pm (Unit
-    8). £2 entry.
-  next_date: 2026-12-12
+  dates: DIY Art Market Valentines Edition, Sat 13 Feb 2027, 11am-5pm (Unit 8); Independent Ceramics Market Valentines Edition, Sun 14 Feb 2027, 11am-5pm (Copeland Park, 133 Copeland Road SE15). £2 entry. The Christmas Art Market (12 Dec) and Christmas Ceramics Market (13 Dec 2026) have passed.
+  next_date: 2027-02-13
   apply: {status: unknown, deadline: null, opens: null}
   window: One general DIY Art Market form for all its markets (see diy-independent-jewellers-christmas-market)
   fee_gbp: null
@@ -3370,7 +3361,7 @@ markets:
   fit: 1
   why: 'Ruled out: an artists'' and publishers'' market, so resold vintage designer jewellery doesn''t fit. Recorded
     because Valentine''s and Peckham Christmas searches surface it.'
-  checked: 2026-11-16
+  checked: 2026-12-21
   sources: ['https://www.eventbrite.co.uk/e/diy-art-market-valentines-edition-tickets-1997326648773', 'https://www.eventbrite.co.uk/e/diy-christmas-art-market-tickets-1963151466884',
     'https://www.eventbrite.co.uk/e/christmas-independent-ceramics-market-tickets-1963164726544', 'https://www.eventbrite.co.uk/o/hackney-flea-maket-4527233341']
   decision: new
@@ -3614,7 +3605,7 @@ markets:
   watch_out: 'Waitlist only, with no guarantee of a space. The waitlist form says 80% of the curated line-up is POC-owned brands and artists, with 20% of spaces open to non-POC creatives, and asks ethnicity for curation. Maker-led: the no-AI note says "everything about your brand should be handmade and designed by you!", and "how is your work made?" offers only maker answers. The only vintage category is clothing. The example price range ("10-150") points to a lower price frame. When answering "what do you make?", describe curated vintage designer jewellery and never where it comes from. D3 gate.'
   fit: 3
   why: 'A Valentine''s-day market (Sat 13 Feb 2027) with a young, Instagram-led creative crowd (DJs, workshops), and the waitlist form explicitly wants "considered vintage rather than things you''d find on the high street". The fee is now published: a £45 half table breaks even at under 1 piece. Held at 3 because it is maker-led, vintage is a side category, the price frame is likely low, applications are closed to the waitlist, and most places are reserved for POC-owned brands. Verified on the organiser''s own linktree and forms.'
-  checked: 2026-12-14
+  checked: 2026-12-21
   sources: ['https://linktr.ee/shaw22', 'https://forms.gle/16bkzx3XKozoUTgH8', 'https://docs.google.com/forms/d/e/1FAIpQLSeTbkFOPAY4pHBWEuvuoV3sVribvu1D6jgV3TFeg6pb09uSmQ/viewform',
     'https://ma.to/venue/shaw.22', 'https://ma.to/event/playing-outside-valentines-market-13-feb-2027']
   decision: new
@@ -3695,8 +3686,7 @@ markets:
     Flea and the Big South London Flea)
   url: https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-1984116759639
   apply_url: null
-  dates: 'Next: Sun 17 Jan 2027, 10am-5pm, £2 entry. A recurring event (Copeland Park''s listings are numbered editions);
-    no later 2027 date on the organiser''s Eventbrite page on 7 Dec 2026.'
+  dates: Sun 17 Jan 2027 and Sun 11 Apr 2027, 10am-5pm, £2 entry (organiser's Eventbrite page, 21 Dec 2026). A recurring event (Copeland Park's listings are numbered editions).
   next_date: 2027-01-17
   apply: {status: unknown, deadline: null, opens: null}
   window: No trader form or criteria published for this event. The organiser's contact is hackneyfleamarket@gmail.com;
@@ -3714,7 +3704,7 @@ markets:
     but it is a salvage and furniture flea with a bargain frame and no jewellery category; the fee is unknown (null).
     Recorded because it surfaces in January 2027 vintage searches and on the organiser's calendar; the Big South
     London Flea is the better test at this venue.
-  checked: 2026-12-07
+  checked: 2026-12-21
   sources: ['https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-1984116759639', 'https://www.eventbrite.co.uk/o/hackney-flea-maket-4527233341']
   decision: new
   our_notes: null
@@ -3842,5 +3832,107 @@ markets:
     it.
   checked: 2026-12-14
   sources: ['https://www.tickettailor.com/events/popupfindercouk/2394311']
+  decision: new
+  our_notes: null
+
+- id: stardust-vintage-antique-fair-london
+  name: Stardust Vintage & Antique Fair (Hampstead / Regent's Park)
+  type: fair
+  city: London
+  where: St Stephen's Church, Pond Street, Hampstead, London NW3 2PP (Christmas fair); also St Mark's Church, Regent's
+    Park, London NW1 7TN (July 2026). Indoor church venues.
+  organiser: Stardust Vintage (Instagram @stardustvintageuk; tickets via Tickettailor "stardustvintageevents")
+  url: https://stardustvintage.co.uk/
+  apply_url: https://stardustvintage.co.uk/
+  dates: 'Last held: Christmas fair Sun 6 Dec 2026 at St Stephen''s, Hampstead ("60 fabulous vintage dealers booked");
+    Sat 11 Jul 2026, 10am-4pm, at St Mark''s, Regent''s Park. Next: Sun 21 Mar 2027 at St Stephen''s, Hampstead
+    per an Antiques Atlas listing only; no 2027 date on the organiser''s own site on 21 Dec 2026.'
+  next_date: null
+  apply: {status: unknown, deadline: null, opens: null}
+  window: No published cycle. Tables are booked by enquiry ("Looking to book a table or want more info on our events?"
+    on the site's Email Us form); each event also has a Tickettailor "vendors" ticket.
+  fee_gbp: null
+  cost: Not published; the Tickettailor vendor page shows no price.
+  commission_pct: null
+  requires: ['Enquiry through the "Email Us" form on stardustvintage.co.uk (name, email, file attachments; no email
+      address published)', Vendor ticket per event on Tickettailor (stardustvintageevents); price not shown]
+  watch_out: 'The 21 Mar 2027 date is from a listing site, not the organiser: confirm before planning. Hampstead
+    and Regent''s Park church-hall fairs draw an older, affluent antiques crowd rather than the young vintage crowd
+    the owner prefers. Mixed with antiques, posters, lighting, glass and furniture. No published dealer criteria,
+    era rule, insurance requirement or fee. D3 gate.'
+  fit: 3
+  why: A one-day indoor vintage fair of about 60 dealers whose own site lists "vintage fashion, jewellery, art,
+    posters, lighting, glass, antique furniture and mid-century design", and its Christmas fair promised "retro
+    fashion, sparkling jewellery", so vintage jewellery is a recognised category and resellers are the model. North
+    London buyers can likely pay £100-300. Held at 3 because the crowd is older and antiques-leaning, the fee is
+    unknown, and the next date is not yet on the organiser's site.
+  checked: 2026-12-21
+  sources: ['https://stardustvintage.co.uk/', 'https://www.tickettailor.com/events/stardustvintageevents/2237694',
+    'https://antiques-atlas.com/dbevents/march2027fairs.php']
+  decision: new
+  our_notes: null
+
+- id: under-the-flyover-flea-hammersmith
+  name: Under The Flyover Flea (Hammersmith Flyover)
+  type: market
+  city: London
+  where: Sussex Place, London W6 9DY, beneath the Hammersmith Flyover (open-air, sheltered by the flyover canopy),
+    near Hammersmith Tube
+  organiser: Hackney Flea Market Ltd (Mark Farhall). Also runs Hackney Flea, Thriftmas, the Giant London Flea, the
+    Big South London Flea and Peckham Salvage Yard.
+  url: https://www.eventbrite.co.uk/e/under-the-flyover-flea-tickets-2005386371621
+  apply_url: https://hackneyfleamarket.com/
+  dates: Sat 1 May 2027, 10am-5pm. Paid entry (Eventbrite ticket about £3.41). Listed on the organiser's Eventbrite
+    page since 24 Nov 2026.
+  next_date: 2027-05-01
+  apply: {status: unknown, deadline: null, opens: null}
+  window: Dated one-off, listed on the organiser's Eventbrite page about five months ahead. Trader route is hackneyfleamarket.com
+    (blocks automated fetches) or hackneyfleamarket@gmail.com.
+  fee_gbp: null
+  cost: Not published.
+  commission_pct: null
+  requires: [Trader application via hackneyfleamarket.com (form unreadable here), 'Organiser email: hackneyfleamarket@gmail.com']
+  watch_out: The listing promises "over 100 of the finest traders of antique decor, period home fixtures & fittings,
+    decorative & architectural antiques, garden furniture, vintage lighting, garms & treasures, and house clearance
+    bargains", so it is a salvage-and-bargain frame with no jewellery named. Open-air under a road flyover ("some
+    protection from the elements"). West London, outside the owner's East London list. Fee unknown.
+  fit: 2
+  why: 'Recorded so the next run doesn''t rediscover it. Same organiser and format as the Giant London Flea: resellers
+    are the whole model and "garms" are in the mix, but the frame is homeware, salvage and bargains. If wanted,
+    ask in the existing Hackney Flea email thread rather than starting a new one.'
+  checked: 2026-12-21
+  sources: ['https://www.eventbrite.co.uk/e/under-the-flyover-flea-tickets-2005386371621', 'https://www.eventbrite.co.uk/o/hackney-flea-maket-4527233341']
+  decision: new
+  our_notes: null
+
+- id: go-east-creatives-maltby-street
+  name: Go East Creatives — Maltby Street Creatives & Makers Market (weekends, outdoor)
+  type: market
+  city: London
+  where: Maltby Street Market, London SE1 3PA (outdoor; shared-gazebo tabletops or 8ft x 8ft pitches)
+  organiser: Go East Vintage (@go.east.vintage; goeast.uk)
+  url: https://linktr.ee/go.east.vintage
+  apply_url: https://docs.google.com/forms/d/e/1FAIpQLScg_Q-2-1yQjnhOq6QijgfEIoBjdBcY2KXOwAqDsCq4D5DwRg/viewform
+  dates: Every weekend; the form lists 9-10 Jan to 27-28 Feb 2027, including 13-14 Feb ("VALENTINE WEEKEND"). Full
+    weekend or Sunday only; Saturday-only not available.
+  next_date: null
+  apply: {status: open, deadline: null, opens: null}
+  window: Book weekends on the "Go East Creatives Maltby Street" form on the linktree; Go East confirms availability,
+    then sends payment details.
+  fee_gbp: 45
+  cost: Tabletop under a shared gazebo £45 a day (bring your own table) or £55 (table included); 8ft x 8ft pitch
+    £65 a day; table hire £10 (Sunday table free with a full weekend on a pitch); overnight storage £10 per 4 suitcases.
+  commission_pct: null
+  requires: ['Google Form: name, email, Instagram, phone, business address, category (Pottery, Art, Fashion, Jewellery,
+      Other), how long trading, dates, pitch, tables, storage', Pay in full or a 25% non-refundable deposit after
+      confirmation, Agreement that all items are authentic plus Go East's Safe Space For All policy]
+  watch_out: Billed as a "Creatives & Makers Market" for "artists, makers, designers and independent brands", so
+    vintage resale belongs on Go East's separate vintage Maltby Street form (go-east-vintage-maltby-street, fit
+    2). Outdoors in winter.
+  fit: 1
+  why: 'Ruled out as a route: it is Go East''s makers stream. Recorded so the next run doesn''t rediscover it from
+    the linktree; use the vintage Maltby Street or indoor Doodle Bar forms instead.'
+  checked: 2026-12-21
+  sources: ['https://linktr.ee/go.east.vintage', 'https://docs.google.com/forms/d/e/1FAIpQLScg_Q-2-1yQjnhOq6QijgfEIoBjdBcY2KXOwAqDsCq4D5DwRg/viewform']
   decision: new
   our_notes: null
